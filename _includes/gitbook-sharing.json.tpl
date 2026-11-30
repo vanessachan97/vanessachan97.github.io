@@ -4,7 +4,11 @@
                 "google": false,
 
                 "github": true,
-                "github_link": "https://github.com/vanessachan97/vanessachan97.github.io",
+              {% if site.github_username %}
+                "github_link": "https://github.com/{{ site.github_username }}",
+              {% else %}
+                "github_link": "https://github.com",
+              {% endif %}
 
                 "telegram": false,
                 "telegram_link": "https://t.me",
