@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: post
 title: Guides
 permalink: /guides
 ---
