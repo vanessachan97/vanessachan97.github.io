@@ -61,7 +61,6 @@ collections:
 
 ordered_collections:
   - guides
-  - posts
   - pages
   - others
 
