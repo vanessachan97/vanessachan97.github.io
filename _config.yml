@@ -49,6 +49,9 @@ exclude:
   - _drafts
 
 collections:
+  guides:
+    output: true
+    permalink: /collection/:path/
   pages:
     output: true
     permalink: /:collection/:path/
@@ -57,6 +60,7 @@ collections:
     permalink: /:collection/:path/
 
 ordered_collections:
+  - guides
   - posts
   - pages
   - others
