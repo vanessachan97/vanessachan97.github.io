@@ -4,7 +4,6 @@ author: Vanessa Chan
 date: 2026-11-30
 category: scholarly-communications
 layout: post
-cover: /assets/cover.png
 ---
 
 This guide was created to aid researchers in funding, advocating for, and measuring the impact of alternative research outputs.
