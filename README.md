@@ -1,9 +1,3 @@
----
-layout: home
-title: Home
-permalink: /
----
-
 Make Jelly site have a GitBook look!
 
 ## Demo
