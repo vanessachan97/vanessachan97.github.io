@@ -1,5 +1,4 @@
 ---
-title: 
 author: Vanessa Chan
 date: 2026-11-30
 category: alt-output-advocacy
