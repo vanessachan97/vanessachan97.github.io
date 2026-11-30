@@ -4,7 +4,7 @@ author: Vanessa Chan
 date: 2026-11-30
 category: alt-output-advocacy
 layout: post
-+ cover: /assets/cover.png
++ cover: /assets/dinosaur.gif
 ---
 
 This guide was created to aid researchers in funding, advocating for, and measuring the impact of alternative research outputs.
