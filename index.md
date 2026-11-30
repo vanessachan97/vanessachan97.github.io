@@ -12,4 +12,4 @@ This website was created using [GitHub Pages][1] and the [GitBook theme for Jeky
 
 [1]: https://pages.github.com
 [2]: https://sighingnow.github.io/jekyll-gitbook
-[3]: https://vanessachan97.hithub.io/guides/alt-output-advocacy-overview
+[3]: https://vanessachan97.github.io/guides/alt-output-advocacy/overview
