@@ -4,12 +4,12 @@ title: Home
 permalink: /
 ---
 
-## Welcome
+# Welcome
 This website is designed to (eventually) hold various guides written by [Vanessa Chan](https://vanessachan.ca/). It was first initiated for the [Alternative Research Output Advocacy Guide][3] created for LIBR 567 with Dr. Heather O'Brien.
 
-## Credits
-This website was created using [GitHub Pages][1] and the [GitBook theme for Jekyll][2] created by Tao He (copyright 2019; open source and released for use under an Apache 2.0 License).
+# Credits
+This website is a [fork](https://github.com/sighingnow/jekyll-gitbook/fork) of the [GitBook theme for Jekyll][1] created by Tao He (copyright 2019; open source and released for use under an Apache 2.0 License) and created using [GitHub Pages][2].
 
-[1]: https://pages.github.com
-[2]: https://sighingnow.github.io/jekyll-gitbook
+[1]: https://sighingnow.github.io/jekyll-gitbook
+[2]: https://pages.github.com
 [3]: https://vanessachan97.github.io/guides/alt-output-advocacy/overview
