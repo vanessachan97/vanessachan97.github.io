@@ -4,7 +4,6 @@ title: Home
 permalink: /
 ---
 
-# Welcome
 This website is designed to (eventually) hold various guides written by Vanessa Chan. It was first initiated for the [Alternative Research Output Advocacy Guide][2] created for LIBR 567 with Dr. Heather O'Brien.
 
 [1]: https://vanessachan.ca/
