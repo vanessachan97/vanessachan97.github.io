@@ -2,7 +2,7 @@
 title: Alternative Research Outputs Advocacy Guide
 author: Vanessa Chan
 date: 2026-11-30
-category: alt-output-advocacy
+category: scholarly-communications
 layout: post
 cover: /assets/cover.png
 ---
@@ -12,30 +12,30 @@ This guide was created to aid researchers in funding, advocating for, and measur
 Overview
 --------
 
-## What are Alternative Research Outputs?
+### What are Alternative Research Outputs?
 For the purposes of this guide, *alternative research outputs* refer to...
 
 Funding Your Projects
 ------
 
-## Seeking Funding Agencies
+### Seeking Funding Agencies
 
-## Grant Writing
+### Grant Writing
 
 Measuring Impact
 ----------------
-## Traditional Impact Measurement in Academia
+### Traditional Impact Measurement in Academia
 
-## Altmetrics
+### Altmetrics
 
-## Frameworks for Community-engaged Projects
+### Frameworks for Community-engaged Projects
 
-## Frameworks for Research Creations
+### Frameworks for Research Creations
 
 
 References
 ----------
 
-## Further Reading
+### Further Reading
 
-## Bibliography
+### Bibliography
