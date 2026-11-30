@@ -4,7 +4,7 @@
                 "google": false,
 
                 "github": true,
-                "github_link": "https://github.com/vanessachan97/canessachan97.github.io",
+                "github_link": "https://github.com/vanessachan97/vanessachan97.github.io",
 
                 "telegram": false,
                 "telegram_link": "https://t.me",
