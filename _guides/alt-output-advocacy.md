@@ -71,6 +71,11 @@ The following documents and guides were used as references for creating this gui
 
 ______
 
+> ##### WARNING
+>
+> Everything below is under construction!
+{: .block-warning }
+
 [Comment text text text]: #
 
 Research Creation: https://guides.ecuad.ca/researchcreation and https://tisch.nyu.edu/research/About-TCR/what-is-creative-research
