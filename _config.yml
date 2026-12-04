@@ -49,9 +49,11 @@ exclude:
   - _drafts
 
 collections:
-  guides/alt-research-output:
+  guides:
     output: true
     permalink: /:collection/:categories/:path/
+  alt-research-output:
+    output: true
     order:
       - overview.md
       - funding.md
