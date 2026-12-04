@@ -52,6 +52,11 @@ collections:
   guides:
     output: true
     permalink: /:collection/:categories/:path/
+    order:
+     - overview.md
+     - funding.md
+     - further-reading.md
+     - under-construction.md
   pages:
     output: true
     permalink: /:collection/:path/
