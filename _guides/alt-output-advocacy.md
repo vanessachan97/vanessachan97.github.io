@@ -4,9 +4,8 @@ author: Vanessa Chan
 date: 2026-12-03
 category: scholarly-communications
 layout: post
-cover: /assets/cover.png "Alternative Research Outputs Adovocacy Guide"
 ---
-tags:
+tags: scholarly communications, faculty assessment, public humanities, community-engaged
 
 ## Overview
 
@@ -28,7 +27,6 @@ For the purposes of this guide, *alternative research outputs* refer to...
 ### Further reading
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
 - 
-
 
 
 https://communityengagement4.sites.olt.ubc.ca/scholarly-resources/community-engaged-scholarship/
@@ -58,7 +56,12 @@ https://researchimpact.ca/resources/narrative-cv/
 
 
 ## Funding Your Projects {#funding}
+### General information
+### Arts-based research
 
+### Comics, critical play, and film studies
+
+### Pop pedagogies
 ### Seeking Funding Agencies {#funder}
 
 https://sparc.ubc.ca/resources-sample-grants
@@ -96,6 +99,12 @@ UBC CCEL Workshop https://ccel.ubc.ca/workshops/applying-for-a-grant/
 https://researchimpact.ca/resources/supporting-research-impact-in-grant-applications/
 
 ## Measuring Impact {#impact}
+### General information
+### Arts-based research
+
+### Comics, critical play, and film studies
+
+### Pop pedagogies
 DORA: https://sfdora.org/about-dora/
 https://www.evalresearchgroup.com/_files/ugd/f5c597_6e2fbb3c82c047728c41ea1d231b390f.pdf
 
@@ -135,7 +144,7 @@ https://www.rassismusmonitor.de/en/methods/art-based-research-methods/
 http://hdl.handle.net/10214/14584
 
 Practice-based Research:https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/
-## References
+## Additional resources and reading
 
 ### Further Reading
 UBC Community Engagement Network: https://communityengagement.ubc.ca/our-work/ce-network/
