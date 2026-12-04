@@ -24,7 +24,37 @@ For the purposes of this guide, *alternative research outputs* refer to...
 - [Public Humanities Hub Resource Library](https://publichumanities.ubc.ca/phh-resource-library/)
 - [Community-University Engagement Support](https://communityengagement4.sites.olt.ubc.ca/)
 
-### Further reading
+## Funding Your Projects {#funding}
+
+### UBC funding resources and opportunities {#fundUBC}
+
+- **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
+- Otherwise, reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators) for application support and explore the [UBC Databases of Internal and External Funding Opportunities](https://research.ubc.ca/support-researchers/attracting-funding/finding-funding)
+- **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only - [see below for student funding](#fundStu)).
+- [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
+- The cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/)
+
+### External funding {#fundExt}
+
+- [Community-Based Research Canada Awards](https://www.communityresearchcanada.ca/awards)
+- [Social Sciences Research Council - Fellowships and Grants](https://www.ssrc.org/fellowships-and-grants/)
+
+### Funding for students {#fundStu}
+
+- **UBC grants and awards**
+  - [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
+  - [Centre for Community Engaged Learning - Student Grants](https://ccel.ubc.ca/students/ccel-grants/)
+  - [Walter Gage Memorial Fund](https://students.ubc.ca/campus-life/involved/funding-project/walter-gage-memorial-fund/)
+  - [Centre for Community Engaged Learning Awards & Funding](https://communityengagement.ubc.ca/resources/awards-funding/)
+    - [Community-University Engagement Support (CUES) Fund](https://communityengagement.ubc.ca/our-work/cues-fund/)
+    - [Community Engagement Partnership Recognition and Exploration (PRE) Fund](https://communityengagement.ubc.ca/our-work/partnership-recognition-and-exploration-fund/)
+- **External grants and awards**
+  - Explore the [award opportunities listed by the Faculty of Graduate and Postdoctoral Studies](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities)
+  - [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/)
+  - [Research Impact Canada Award](https://researchimpact.ca/kmb-research/ric-award/) for graduate students (Master's and Doctorate)
+  - [Trudeau Foundation Doctoral Scholarship](https://www.trudeaufoundation.ca/become-a-scholar/)
+
+## Further reading
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
 
 - **Research Funding**
@@ -48,54 +78,11 @@ Public scholarship: https://oabooks-toolkit.org/lifecycle/article/7988732-public
 Public Humanities: https://publichumanities.ubc.ca/about/what-are-the-public-humanities/
 
 
-## Funding Your Projects {#funding}
-
-### UBC funding resources and opportunities {#fundUBC}
-
-- **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
-- Otherwise, reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators) for application support and explore the [UBC Databases of Internal and External Funding Opportunities](https://research.ubc.ca/support-researchers/attracting-funding/finding-funding)
-- Interested in community-engaged classrooms? Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only - [see below for student funding](#fundStu)) or the [Community-University Engagement Support (CUES) Fund](https://communityengagement.ubc.ca/our-work/cues-fund/).
-- See [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
-
-### External funding {#fundExt}
-
-- [Community-Based Research Canada Awards](https://www.communityresearchcanada.ca/awards)
-- [Social Sciences Research Council - Fellowships and Grants](https://www.ssrc.org/fellowships-and-grants/)
-
-### Funding for students {#fundStu}
-
-- **UBC grants and awards**
-  - [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
-  - The cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/)
-  - [Centre for Community Engaged Learning - Student Grants](https://ccel.ubc.ca/students/ccel-grants/)
-- **External grants and awards**
-  - Explore the [award opportunities listed by the Faculty of Graduate and Postdoctoral Studies](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities)
-  - [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/)
-  - [Research Impact Canada Award](https://researchimpact.ca/kmb-research/ric-award/) for graduate students (Master's and Doctorate)
-  - [Trudeau Foundation Doctoral Scholarship](https://www.trudeaufoundation.ca/become-a-scholar/)
-
-
-#### Comics, critical play, and film studies
-
-
 
 City of Vancouver: http://vancouver.ca/people-programs/grants-and-awards.aspx
 Vancity: https://www.vancity.com/about/impact/grants/systems-transformation
 Vancouver Foundation: https://www.vancouverfoundation.ca/grant-seekers/find-grants/
 Mellon Foundation: https://www.mellon.org/resources/for-grant-seekers
-
-
-#### Funding Community-engaged Projects
-
-
- https://communityengagement.ubc.ca/resources/awards-funding/
-
-
-https://students.ubc.ca/campus-life/involved/funding-project/walter-gage-memorial-fund/
-
-
-
-Community Engagement Partnership Recognition and Exploration (PRE) Fund: https://communityengagement.ubc.ca/our-work/partnership-recognition-and-exploration-fund/
 
 
 ### Grant Writing {#grants}
