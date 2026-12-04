@@ -1,3 +1,11 @@
+---
+title: Under Construction
+author: Vanessa Chan
+date: 2026-12-04
+category: scholarly-communications
+layout: post
+---
+
 ## Further reading
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
 
