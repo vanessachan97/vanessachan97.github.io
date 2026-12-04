@@ -51,14 +51,8 @@ exclude:
 collections:
   guides:
     output: true
+    sort_by: guide_order
     permalink: /:collection/:categories/:path/
-  alt-research-output:
-    output: true
-    order:
-      - overview.md
-      - funding.md
-      - further-reading.md
-      - under-construction.md
   pages:
     output: true
     permalink: /:collection/:path/
