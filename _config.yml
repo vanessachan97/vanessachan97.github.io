@@ -49,7 +49,7 @@ exclude:
   - _drafts
 
 collections:
-  guides:
+  guides/alt-research-output:
     output: true
     permalink: /:collection/:categories/:path/
     order:
