@@ -30,7 +30,7 @@ For the purposes of this guide, *alternative research outputs* refer to...
 
 - **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
 - Otherwise, reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators) for application support and explore the [UBC Databases of Internal and External Funding Opportunities](https://research.ubc.ca/support-researchers/attracting-funding/finding-funding)
-- **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only - [see below for student funding](#fundStu)).
+- **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only)
 - [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
 - The cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/)
 
@@ -103,74 +103,74 @@ https://researchimpact.ca/resources/supporting-research-impact-in-grant-applicat
 ### Comics, critical play, and film studies
 
 ### Pop pedagogies
-DORA: https://sfdora.org/about-dora/
-https://www.evalresearchgroup.com/_files/ugd/f5c597_6e2fbb3c82c047728c41ea1d231b390f.pdf
+[DORA](https://sfdora.org/about-dora/)
+[](https://www.evalresearchgroup.com/_files/ugd/f5c597_6e2fbb3c82c047728c41ea1d231b390f.pdf)
 
 ### Traditional and Emerging Impact Measurement in Academia
 [UBC Databases of Internal and External Awards for Faculty](https://research.ubc.ca/support-researchers/prizes-awards)
-https://www.lib.uoguelph.ca/scholarship-publishing/track-your-research-impact/research-metrics/
-https://sfdora.org/resource/quantitative-methods-in-research-evaluation-citation-indicators-altmetrics-and-artificial-intelligence/
-https://sfdora.org/resource/guidance-on-the-responsible-use-of-quantitative-indicators-in-research-assessment/
-https://sfdora.org/resource/what-is-the-h-index-and-what-are-its-limitations-or-stop-using-the-h-index/
-Federation for the Humanities and Social Sciences: https://sfdora.org/resource/federation-for-the-humanities-and-social-sciences-federation-des-sciences-humaines/
-Leiden Manifesto: https://www.nature.com/articles/520429a / https://sfdora.org/resource/the-leiden-manifesto-for-research-metrics/
-http://hdl.handle.net/2262/98474
-https://library.uwinnipeg.ca/research/dissemination/research-impact.html
+[](https://www.lib.uoguelph.ca/scholarship-publishing/track-your-research-impact/research-metrics/)
+[](https://sfdora.org/resource/quantitative-methods-in-research-evaluation-citation-indicators-altmetrics-and-artificial-intelligence/)
+[](https://sfdora.org/resource/guidance-on-the-responsible-use-of-quantitative-indicators-in-research-assessment/)
+[](https://sfdora.org/resource/what-is-the-h-index-and-what-are-its-limitations-or-stop-using-the-h-index/)
+[Federation for the Humanities and Social Sciences](https://sfdora.org/resource/federation-for-the-humanities-and-social-sciences-federation-des-sciences-humaines/)
+[Leiden Manifesto](https://www.nature.com/articles/520429a) / [](https://sfdora.org/resource/the-leiden-manifesto-for-research-metrics/)
+[](http://hdl.handle.net/2262/98474)
+[](https://library.uwinnipeg.ca/research/dissemination/research-impact.html)
 
 #### Tenure and Promotion
-Values-based assessment: https://sfdora.org/resource/worksheet-for-values-based-academic-assessment/
-https://sfdora.org/resource/humetricshss-workshop-kit/
-UNESCO (2022). BEYOND LIMITS New Ways to Reinvent Higher Education. https://cdn.eventscase.com/www.whec2022.org/uploads/users/699058/uploads/69c2df623079c3845e236c56ba2d7a8aa21b3d75489e28c7910226f24f7989aec7aae05a23f31fae4587aeb4be088f99dccd.6282b2a95281d.pdf
-https://sfdora.org/resource/the-open-reviewers-toolkit/
-https://sfdora.org/resource/room-for-everyones-talent/
-https://www.commonapproach.org/standards/common-foundations/
+[Values-based assessment](https://sfdora.org/resource/worksheet-for-values-based-academic-assessment/)
+[](https://sfdora.org/resource/humetricshss-workshop-kit/)
+[UNESCO (2022). BEYOND LIMITS New Ways to Reinvent Higher Education](https://cdn.eventscase.com/www.whec2022.org/uploads/users/699058/uploads/69c2df623079c3845e236c56ba2d7a8aa21b3d75489e28c7910226f24f7989aec7aae05a23f31fae4587aeb4be088f99dccd.6282b2a95281d.pdf)
+[](https://sfdora.org/resource/the-open-reviewers-toolkit/)
+[](https://sfdora.org/resource/room-for-everyones-talent/)
+[](https://www.commonapproach.org/standards/common-foundations/)
 ### Frameworks for Community-engaged Projects {#CER}
-Impact narratives: https://sfdora.org/resource/researcher-impact-framework-building-audience-focused-evidence-based-impact-narratives/
-Carnegie Classification: https://carnegieclassifications.acenet.edu/elective-classifications/community-engagement/
- Can: https://carnegieclassifications.acenet.edu/news/canadian-carnegie-community-engagement/
- at UBC: https://communityengagement.ubc.ca/our-work/canadian-carnegie-community-engagement-classification/
-Collective Impact Forum Guide to Evaluating Collective Impact: https://collectiveimpactforum.org/resource/guide-to-evaluating-collective-impact/
-https://researchimpact.ca/resources/research-impact-assessment-new-approaches-and-resources/
+[Impact narratives](https://sfdora.org/resource/researcher-impact-framework-building-audience-focused-evidence-based-impact-narratives/)
+[Carnegie Classification](https://carnegieclassifications.acenet.edu/elective-classifications/community-engagement/)
+ [Carnegie Classification in Canada](https://carnegieclassifications.acenet.edu/news/canadian-carnegie-community-engagement/)
+ [Carnegie Classification at UBC](https://communityengagement.ubc.ca/our-work/canadian-carnegie-community-engagement-classification/)
+[Collective Impact Forum Guide to Evaluating Collective Impact](https://collectiveimpactforum.org/resource/guide-to-evaluating-collective-impact/)
+[](https://researchimpact.ca/resources/research-impact-assessment-new-approaches-and-resources/)
 
 ### Frameworks for Research Creations {#research-creations}
 
-Tenure at BC https://hr.ubc.ca/working-ubc/faculty-resources/tenure-and-faculty-appointments
-https://hr.ubc.ca/sites/default/files/documents/SAC_Guide.pdf
-https://hr.ubc.ca/sites/default/files/wp-content/blogs.dir/7/files/Checklist-for-Heads-Tenure-and-Promotion.pdf
-https://communityengagement.ubc.ca/partnering-in-research/promotion-and-tenure-takeaways/
-Arst-based Research: https://helenkara.com/2017/08/31/how-to-evaluate-excellence-in-arts-based-research/
-https://www.rassismusmonitor.de/en/methods/art-based-research-methods/
-http://hdl.handle.net/10214/14584
+[Tenure at UBC](https://hr.ubc.ca/working-ubc/faculty-resources/tenure-and-faculty-appointments)
+[](https://hr.ubc.ca/sites/default/files/documents/SAC_Guide.pdf)
+[](https://hr.ubc.ca/sites/default/files/wp-content/blogs.dir/7/files/Checklist-for-Heads-Tenure-and-Promotion.pdf)
+[](https://communityengagement.ubc.ca/partnering-in-research/promotion-and-tenure-takeaways/)
+[Article on evaluating arts-based research](https://helenkara.com/2017/08/31/how-to-evaluate-excellence-in-arts-based-research/)
+[](https://www.rassismusmonitor.de/en/methods/art-based-research-methods/)
+[](http://hdl.handle.net/10214/14584)
 
-Practice-based Research:https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/
+[Practice-based Research](https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/)
 
 
 ## Narrative CVs
-https://sfdora.org/resource/writing-and-evaluating-narrative-cvs-breaking-barriers-in-research-funding-applications/
-https://sfdora.org/resource/narrative-cv-implementation-and-feedback-results/
-https://sfdora.org/resource/using-narrative-cvs-identifying-shared-objectives-and-monitoring-effectiveness/
-UCalgary guide on Narrative CV writing: https://tcvguide.ca/#quickstart, https://tcvguide.ca/
-Tri-agency CV: https://cihr-irsc.gc.ca/e/53574.html & review: https://cihr-irsc.gc.ca/e/54339.html
-https://researchimpact.ca/resources/narrative-cv/
+[](https://sfdora.org/resource/writing-and-evaluating-narrative-cvs-breaking-barriers-in-research-funding-applications/)
+[](https://sfdora.org/resource/narrative-cv-implementation-and-feedback-results/)
+[](https://sfdora.org/resource/using-narrative-cvs-identifying-shared-objectives-and-monitoring-effectiveness/)
+[UCalgary guide on Narrative CV writing](https://tcvguide.ca/#quickstart), [](https://tcvguide.ca/)
+[Tri-agency CV](https://cihr-irsc.gc.ca/e/53574.html) and [Tri-agency CV review](https://cihr-irsc.gc.ca/e/54339.html)
+[](https://researchimpact.ca/resources/narrative-cv/)
 
 ## Additional resources and reading
 
 ### Further Reading
-UBC Community Engagement Network: https://communityengagement.ubc.ca/our-work/ce-network/
-https://www.sfu.ca/ceri/resources/resources.html
-https://www.cymha.ca/en/media-manager/media-pages/resource-hub/doing-more-with-what-you-know-knowledge-mobilization-toolkit/
-https://www.cymha.ca/en/media-manager/media-pages/resource-hub/clearer-insights-greater-impact-a-program-evaluation-toolkit/
-?  https://www.uvic.ca/research/centres/circle/
-? https://consult.ucsf.edu/guidance/community-engaged-research
+[UBC Community Engagement Network](https://communityengagement.ubc.ca/our-work/ce-network/)
+[](https://www.sfu.ca/ceri/resources/resources.html)
+[](https://www.cymha.ca/en/media-manager/media-pages/resource-hub/doing-more-with-what-you-know-knowledge-mobilization-toolkit/)
+[](https://www.cymha.ca/en/media-manager/media-pages/resource-hub/clearer-insights-greater-impact-a-program-evaluation-toolkit/)
+?  [](https://www.uvic.ca/research/centres/circle/)
+? [](https://consult.ucsf.edu/guidance/community-engaged-research)
 
 ### Tools
-Research team labour attribution with CRediT: https://sfdora.org/resource/tenzing/
-https://sfdora.org/resource/resume-for-researchers/
-Social Impact Lab Toolkit: https://sil-toolkit.ccel.ubc.ca/social-impact-lab-toolkit/
-Community Engagement Toolkit: https://collectiveimpactforum.org/resource/community-engagement-toolkit/
-SPARC BC Community Engagement Toolkit:https://www.sparc.bc.ca/wp-content/uploads/2017/03/community-engagement-toolkit.pdf
-https://researchimpact.ca/resources/knowledge-engagement-impact-assessment-toolkit/
-https://researchimpact.ca/resources/broader-impacts-wizard/
-https://sites.lsa.umich.edu/humanities-assessment-archive/
+- [Research team labour attribution with CRediT](https://sfdora.org/resource/tenzing/)
+[](https://sfdora.org/resource/resume-for-researchers/0)
+- [Social Impact Lab Toolkit](https://sil-toolkit.ccel.ubc.ca/social-impact-lab-toolkit/)
+- [Community Engagement Toolkit](https://collectiveimpactforum.org/resource/community-engagement-toolkit/)
+- [SPARC BC Community Engagement Toolkit](https://www.sparc.bc.ca/wp-content/uploads/2017/03/community-engagement-toolkit.pdf)
+[](https://researchimpact.ca/resources/knowledge-engagement-impact-assessment-toolkit/)
+[](https://researchimpact.ca/resources/broader-impacts-wizard/)
+[](https://sites.lsa.umich.edu/humanities-assessment-archive/)
 
 ### Bibliography
