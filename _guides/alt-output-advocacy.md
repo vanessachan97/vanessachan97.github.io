@@ -7,9 +7,7 @@ layout: post
 ---
 tags: scholarly communications, faculty assessment, public humanities, community-engaged
 
-## Overview
-
-### About this guide
+## About this guide
 This guide is a starting point for researchers with the [Pop Culture Cluster](https://pop-culture.arts.ubc.ca/) to get funding for and measure the impact of alternative research outputs. It also shares frameworks, selected examples, and resources for advocating for both community-engaged and public scholarship. It is not intended for research about creative or participatory research outputs.
 
 ### What are Alternative Research Outputs? {#aro-def}
@@ -23,20 +21,23 @@ For the purposes of this guide, *alternative research outputs* refer to...
 - [Xwi7xwa Library's Research Guides](https://guides.library.ubc.ca/xwi7xwaresearchguide)
 
 ### Related UBC resources
+- [Public Humanities Hub Resource Library](https://publichumanities.ubc.ca/phh-resource-library/)
+- [Community-University Engagement Support](https://communityengagement4.sites.olt.ubc.ca/)
 
 ### Further reading
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
-- 
 
+- *Research Funding*
+ - [UBC Support for Researchers - Attracting Funding](https://research.ubc.ca/support-researchers/attracting-funding)
+ - [University of Winnipeg Knowledge Mobilization and Research Impact Hub](https://www.uwinnipeg.ca/knowledge-mobilization/km-resources-for-researchers/research-design-and-securing-research-funding.html)
+ - [University of Guelph Community Engaged Scholarship Institute list of funding opportunities](https://www.cesinstitute.ca/knowledge-mobilization/kmb-ces-funding-opportunities)
 
-https://communityengagement4.sites.olt.ubc.ca/scholarly-resources/community-engaged-scholarship/
+- *Research Impact*
+ - [University of Victoria Research and Scholarly Impact LibGuide](https://libguides.uvic.ca/research-impact)
+ - [University of Alberta Introduction to Research Impact](https://www2.library.ualberta.ca/tutorials/introduction-to-research-impact-raw-NiOnRYyb/content/)
 
-https://www.uwinnipeg.ca/knowledge-mobilization/km-resources-for-researchers/research-design-and-securing-research-funding.html
-https://leongcentre.utoronto.ca/resources-community-engaged-research
-https://libguides.uvic.ca/research-impact
-https://libguides.uvic.ca/KMb/planning#s-lg-box-16684261
-https://www2.library.ualberta.ca/tutorials/introduction-to-research-impact-raw-NiOnRYyb/content/#/
-
+- *Community-Engaged Research*
+ - [University of Toronto Edwin S.H. Leong Centre for Healthy Children Resources for Community-Engaged Research](https://leongcentre.utoronto.ca/resources-community-engaged-research)
 
 
 [Comment text text text]: #
@@ -46,40 +47,35 @@ Public scholarship: https://oabooks-toolkit.org/lifecycle/article/7988732-public
 Public Humanities: https://publichumanities.ubc.ca/about/what-are-the-public-humanities/
 
 
-## Narrative CVs
-https://sfdora.org/resource/writing-and-evaluating-narrative-cvs-breaking-barriers-in-research-funding-applications/
-https://sfdora.org/resource/narrative-cv-implementation-and-feedback-results/
-https://sfdora.org/resource/using-narrative-cvs-identifying-shared-objectives-and-monitoring-effectiveness/
-UCalgary guide on Narrative CV writing: https://tcvguide.ca/#quickstart, https://tcvguide.ca/
-Tri-agency CV: https://cihr-irsc.gc.ca/e/53574.html & review: https://cihr-irsc.gc.ca/e/54339.html
-https://researchimpact.ca/resources/narrative-cv/
-
-
 ## Funding Your Projects {#funding}
-### General information
-### Arts-based research
 
-### Comics, critical play, and film studies
-
-### Pop pedagogies
 ### Seeking Funding Agencies {#funder}
 
-https://sparc.ubc.ca/resources-sample-grants
+- Explore the [UBC Databases of Internal and External Funding Opportunities](https://research.ubc.ca/support-researchers/attracting-funding/finding-funding)
+- Getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding? Are you UBC faculty or staff? Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
+- [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
+- For student members of the cluster:
+ - [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/)
+ - [Research Impact Canada Award](https://researchimpact.ca/kmb-research/ric-award/) for graduate students (Master's and Doctorate)
+
+#### Arts-based research
+
+#### Comics, critical play, and film studies
+
+#### Pop pedagogies
+
 https://ors.ubc.ca/funding-opportunities/grant-facilitators
 
-Canadian Fuding Agencies: https://sfdora.org/case-study/ref-group-indigenous-research/
 SSHRC https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx
 Social Sciences Research Council: https://www.ssrc.org/fellowships-and-grants/
-UBC Database of Internal and External Awards for Faculty: https://research.ubc.ca/support-researchers/prizes-awards
-UBC Support for Researchers for Securing Funding: https://research.ubc.ca/support-researchers/attracting-funding
-UBC Faculty Awards, including early career awards: https://prizes.research.ubc.ca/faculty-research-award-opportunities
-UBC Public Humanities Hub: https://publichumanities.ubc.ca/funding/
+
+
 
 City of Vancouver: http://vancouver.ca/people-programs/grants-and-awards.aspx
 Vancity: https://www.vancity.com/about/impact/grants/systems-transformation
 Vancouver Foundation: https://www.vancouverfoundation.ca/grant-seekers/find-grants/
 Mellon Foundation: https://www.mellon.org/resources/for-grant-seekers
-https://www.cesinstitute.ca/knowledge-mobilization/kmb-ces-funding-opportunities
+
 
 #### Funding Community-engaged Projects
 
@@ -109,6 +105,7 @@ DORA: https://sfdora.org/about-dora/
 https://www.evalresearchgroup.com/_files/ugd/f5c597_6e2fbb3c82c047728c41ea1d231b390f.pdf
 
 ### Traditional and Emerging Impact Measurement in Academia
+[UBC Databases of Internal and External Awards for Faculty](https://research.ubc.ca/support-researchers/prizes-awards)
 https://www.lib.uoguelph.ca/scholarship-publishing/track-your-research-impact/research-metrics/
 https://sfdora.org/resource/quantitative-methods-in-research-evaluation-citation-indicators-altmetrics-and-artificial-intelligence/
 https://sfdora.org/resource/guidance-on-the-responsible-use-of-quantitative-indicators-in-research-assessment/
@@ -144,6 +141,16 @@ https://www.rassismusmonitor.de/en/methods/art-based-research-methods/
 http://hdl.handle.net/10214/14584
 
 Practice-based Research:https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/
+
+
+## Narrative CVs
+https://sfdora.org/resource/writing-and-evaluating-narrative-cvs-breaking-barriers-in-research-funding-applications/
+https://sfdora.org/resource/narrative-cv-implementation-and-feedback-results/
+https://sfdora.org/resource/using-narrative-cvs-identifying-shared-objectives-and-monitoring-effectiveness/
+UCalgary guide on Narrative CV writing: https://tcvguide.ca/#quickstart, https://tcvguide.ca/
+Tri-agency CV: https://cihr-irsc.gc.ca/e/53574.html & review: https://cihr-irsc.gc.ca/e/54339.html
+https://researchimpact.ca/resources/narrative-cv/
+
 ## Additional resources and reading
 
 ### Further Reading
