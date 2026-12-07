@@ -54,7 +54,6 @@ collections:
     permalink: /:collection/:categories/:guide_url/
   sections:
     output: false
-    sort_by: guide_order
   pages:
     output: true
     permalink: /:collection/:path/
