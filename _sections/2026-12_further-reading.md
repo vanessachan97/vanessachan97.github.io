@@ -3,6 +3,8 @@ title: Further Reading
 author: Vanessa Chan
 date: 2026-12-04
 category: scholarly-communications
+guide: alt-research-output
+guide_order: 5
 layout: post
 ---
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
