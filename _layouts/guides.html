@@ -3,7 +3,7 @@ layout: post
 ---
 
 {% for section in site.sections %}
-{% if section.guide == page.guide %}
+{% if section.guide == page.guide | sort: guide_order %}
 {{ section.output }}
 {% endif %}
 {% endfor %}
