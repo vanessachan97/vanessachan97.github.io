@@ -51,7 +51,7 @@ exclude:
 collections:
   guides:
     output: true
-    permalink: /:collection/:categories/:guide_url/
+    permalink: /:collection/:categories/:guide_url
   sections:
     output: false
   pages:
@@ -65,6 +65,14 @@ ordered_collections:
   - guides
   - pages
   - others
+
+defaults:
+  - scope:
+      path: "" # Targets all files in the collection
+      type: "guides" # Must match the exact collection name
+    values:
+      layout: "guides"
+      author: "Vanessa Chan"
 
 page_width: 800px
 
