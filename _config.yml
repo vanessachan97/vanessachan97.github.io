@@ -51,7 +51,7 @@ exclude:
 collections:
   guides:
     output: true
-    permalink: /:collection/:categories/:path/
+    permalink: /:collection/:categories/:guide_url/
   sections:
     output: false
     sort_by: guide_order
