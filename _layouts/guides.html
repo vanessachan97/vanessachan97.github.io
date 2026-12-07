@@ -10,7 +10,7 @@ layout: post
 
 {% for section in site.sections %}
 {% if section.guide == page.guide %}
-{{ section.content }}
+{{ section.output }}
 {% if section.last-updated != page.last-updated %}
 This section was last updated {{ section.last-updated }}.
 {% endif %}
