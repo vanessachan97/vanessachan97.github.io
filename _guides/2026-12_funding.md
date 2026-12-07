@@ -3,6 +3,7 @@ title: Funding Your Projects
 author: Vanessa Chan
 date: 2026-12-04
 category: scholarly-communications
+guide: alt-research-output
 guide_order: 3
 layout: post
 ---
