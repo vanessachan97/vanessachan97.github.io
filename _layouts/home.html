@@ -31,6 +31,18 @@
                 <div class="body-inner">
                     {%- include body.html -%}
 
+                   <div class="guide-list">
+                       <h1>Guides</h1>
+                       
+                       <ul>
+                           {% for guide in site.guides %}
+                           <li>
+                               <a class="post-link" href="{{ guide.url | prepend: site.baseurl }}"> {{ guide.title }}</a>
+                           </li>
+                           {% endfor %}
+                       </ul>
+                   </div> 
+
                     <a href="{{site.baseurl}}/" class="navigation navigation-pre navigation-unique">
                         <i class="fa"></i>
                     </a>
