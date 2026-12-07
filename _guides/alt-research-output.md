@@ -5,5 +5,5 @@ date: 2026-12-07
 last-updated: 2026-12-07
 layout: guides
 category: scholarly-communications
-guide: alt-research-output
----
+guide: alt-output-advocacy
+----
