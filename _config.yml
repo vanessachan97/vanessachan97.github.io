@@ -53,7 +53,7 @@ collections:
     output: true
     permalink: /:collection/:categories/:path
   sections:
-    output: false
+    output: true
   pages:
     output: true
     permalink: /:collection/:path/
