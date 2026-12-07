@@ -11,13 +11,13 @@ This guide is a starting point for researchers with the [Pop Culture Cluster](ht
 ### What are Alternative Research Outputs? {#aro-def}
 For the purposes of this guide, *alternative research outputs* refer to...
 
-### Related research guides
+## Related research guides
 - [Research Impact](https://guides.library.ubc.ca/researchimpact)
 - [Digital Humanities LibGuide](https://guides.library.ubc.ca/dh)
 - [Community Engaged Learning](https://guides.library.ubc.ca/communityengagedlearning)
 - [Community Engaged Research](https://guides.library.ubc.ca/communityengagedresearch)
 - [Xwi7xwa Library's Research Guides](https://guides.library.ubc.ca/xwi7xwaresearchguide)
 
-### Related UBC resources
+## Related UBC resources
 - [Public Humanities Hub Resource Library](https://publichumanities.ubc.ca/phh-resource-library/)
 - [Community-University Engagement Support](https://communityengagement4.sites.olt.ubc.ca/)
