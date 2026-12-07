@@ -7,4 +7,3 @@ layout: guides
 category: scholarly-communications
 guide: alt-research-output
 ---
-txt txt t
