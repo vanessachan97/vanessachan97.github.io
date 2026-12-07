@@ -3,6 +3,7 @@ title: Under Construction
 author: Vanessa Chan
 date: 2026-12-04
 category: scholarly-communications
+guide: alt-research-output
 layout: post
 ---
 
