@@ -1,7 +1,7 @@
 ---
-last-updates: 2026-12-07
-guide: alt-output-advocacy
-guide_order: 3
+last-updated: 2026-12-07
+guide: 01
+guide_order: 03
 ---
 # Funding Your Projects
 ## General resources
