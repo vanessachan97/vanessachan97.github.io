@@ -1,11 +1,8 @@
 ---
 title: Overview
-author: Vanessa Chan
-date: 2026-12-04
+last-update: 2026-12-07
 guide: alt-research-output
 guide_order: 1
-category: scholarly-communications
-layout: post
 ---
 # Alternative Research Outputs Advocacy Guide
 tags: scholarly communications, faculty assessment, public humanities, community-engaged
