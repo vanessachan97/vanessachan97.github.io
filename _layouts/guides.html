@@ -1,10 +1,16 @@
 ---
 layout: post
 ---
-<em>Last updated</em>: {{page.last-updated}}
+<h1>{{ page.title }}</h1>
+<strong>Categories</strong>: {{ page.categories }}
+<em>Tags</em>: {{ page.tags }}
+<em>Last updated</em>: {{ page.last-updated }}
 
 {% for section in site.sections %}
 {% if section.guide == page.guide %}
 {{ section.output }}
+{% if section.last-updated == page.last-updated %}
+This section was last updated {{ section.last-updated }}.
+{% endif %}
 {% endif %}
 {% endfor %}
