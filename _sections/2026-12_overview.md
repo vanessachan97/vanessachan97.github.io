@@ -1,11 +1,9 @@
 ---
-title: Overview
 last-update: 2026-12-07
-guide: alt-research-output
-guide_order: 1
+guide: alt-output-advocacy
+guide_order: 0
 ---
-# Alternative Research Outputs Advocacy Guide
-tags: scholarly communications, faculty assessment, public humanities, community-engaged
+# Overview
 
 ## About this guide
 This guide is a starting point for researchers with the [Pop Culture Cluster](https://pop-culture.arts.ubc.ca/) to get funding for and measure the impact of alternative research outputs. It also shares frameworks, selected examples, and resources for advocating for both community-engaged and public scholarship. It is not intended for research about creative or participatory research outputs.
