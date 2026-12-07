@@ -1,5 +1,5 @@
 ---
-last-updates: 2026-12-07
+last-updated: 2026-12-07
 guide: 01
 guide_order: 05
 ---
