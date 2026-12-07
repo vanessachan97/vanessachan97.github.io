@@ -1,12 +1,11 @@
 ---
-title: Further Reading
-author: Vanessa Chan
-date: 2026-12-04
-category: scholarly-communications
-guide: alt-research-output
-guide_order: 5
-layout: post
+last-updates: 2026-12-07
+guide: 01
+guide_order: 05
 ---
+
+# Further Reading
+
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
 
 ## Research Funding
