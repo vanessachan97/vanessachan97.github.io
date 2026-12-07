@@ -1,13 +1,9 @@
 ---
-title: Funding Your Projects
-author: Vanessa Chan
-date: 2026-12-04
-category: scholarly-communications
-guide: alt-research-output
+last-updates: 2026-12-07
+guide: alt-output-advocacy
 guide_order: 3
-layout: post
 ---
-
+# Funding Your Projects
 ## General resources
 
 ### UBC funding resources and opportunities
