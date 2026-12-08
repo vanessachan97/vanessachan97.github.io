@@ -1,11 +1,10 @@
 ---
 layout: post
 ---
-{% assign tags = site.tags | first %}
-{% for tag in tags %}
-  <h3>{{ tag }}</h3>
+{% for tag in site.tags %}
+  <h3>{{ tag[0] }}</h3>
   <ul>
-    {% assign guides = site.guides | where_exp: 'item', 'item.tags contains {{ tag }}' %}
+    {% assign guides = site.guides | where_exp: 'post', 'post.tags contains {{ tag[0] }}' %}
     {% for guide in guides %}
       <li><a href="{{ guide.url }}">{{ guide.title }}</a></li>
     {% endfor %}
