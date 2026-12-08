@@ -13,7 +13,7 @@ layout: post
 {%- if page.tags -%}
 <strong>Tags</strong>:
     {% for tag in page.tags %}
-        <a href="{{site.baseurl}}/archive#{{tag | slugize}}">
+        <a href="{{site.baseurl}}/tag-list#{{tag | slugize}}">
             #{{ tag }}
         </a>
     {% endfor %}
