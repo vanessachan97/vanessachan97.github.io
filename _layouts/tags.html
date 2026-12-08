@@ -3,7 +3,7 @@ layout: post
 ---
 {{ content }}
 
-{% assign raw_tags = site.my_collection | map: 'tags' | compact %}
+{% assign raw_tags = site.guides | map: 'tags' | compact %}
 {% assign all_tags = "" | split: "" %}
 
 {% for tag_list in raw_tags %}
