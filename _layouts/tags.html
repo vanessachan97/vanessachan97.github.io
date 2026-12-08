@@ -5,6 +5,7 @@ layout: post
 
 {% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq %}
 {% for tag in tags %}
+<div id="#{{ tag }}">
   <h3>{{ tag }}</h3>
   <ul>
   {% for guide in site.guides %}
@@ -13,4 +14,5 @@ layout: post
     {% endif %}
   {% endfor %}
   </ul>
+</div>
 {% endfor %}
