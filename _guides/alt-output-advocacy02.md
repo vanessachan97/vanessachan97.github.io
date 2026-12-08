@@ -1,8 +1,8 @@
 ---
 title: Measuring Impact
 last-updated: 2026-12-07
-guide: 02
-guide_order: 10
+guide: 01
+guide_order: 2
 layout: post
 ---
 
