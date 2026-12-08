@@ -5,7 +5,7 @@ layout: post
 
 {% assign docs_by_tags = site.documents | group_by: 'tags' %}
 {% assign tags = docs_by_tags | split: "," %}
-{% for tag in tags %}
+{% for tag in docs_by_tags %}
 <h2>{{ tag.name }}</h2>
 <ul>
     {% for item in tag.items %}
@@ -13,3 +13,24 @@ layout: post
     {% endfor %}
 </ul>
 {% endfor %}
+
+{% assign raw_tags = site.my_collection | map: 'tags' | compact %}
+{% assign all_tags = "" | split: "" %}
+
+{% for tag_list in raw_tags %}
+  {% assign all_tags = all_tags | concat: tag_list %}
+{% endfor %}
+
+{% assign unique_tags = all_tags | uniq | sort %}
+
+{% for tag in unique_tags %}
+  <h2>{{ tag }}</h2>
+  <ul>
+    {% for item in site.my_collection %}
+      {% if item.tags contains tag %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+{% endfor %}
+
