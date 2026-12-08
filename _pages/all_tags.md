@@ -1,4 +1,5 @@
 ---
+title: All Site Tags
 layout: post
 ---
 {% for tag in site.tags %}
