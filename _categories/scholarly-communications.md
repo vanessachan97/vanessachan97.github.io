@@ -1,5 +1,5 @@
 ---
 title: Scholarly Communications
 layout: category
-categories: scholarly-communications
+categories: scholarly-communications category
 ---
