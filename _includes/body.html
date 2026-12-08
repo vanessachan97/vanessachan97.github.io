@@ -25,13 +25,12 @@
                        <h1>Guides</h1>
                        
                        <ul>
-                           {% for guide in site.guides %}
-                           {% if guide.gindex == 'true' %}
+                           {% assign guides = site.guides | where: "gindex", "true" | compact | sort: "guide" %}
+
+                           {% for guide in guides %}
                            <li>
-                               <a class="post-link" href="{{ guide.url | prepend: site.baseurl }}"> {{ guide.title }}</a>
+                               <a href="{{ guide.url | prepend: site.baseurl }}"> {{ guide.title }}</a>
                            </li>
-                           {% else %}
-                           {% endif %}
                            {% endfor %}
                        </ul>
                     </div>
