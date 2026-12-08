@@ -3,7 +3,7 @@ layout: post
 ---
 {{ content }}
 
-{% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq | sort: 'name' %}
+{% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq | sort %}
 {% for tag in tags %}
   <h2 id="{{ tag }}">{{ tag }}</h2>
   <ul>
