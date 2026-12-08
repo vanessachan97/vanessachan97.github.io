@@ -4,7 +4,7 @@ layout: post
 {{ content }}
 
 {% assign raw_tags = site.guides | map: 'tags' | compact %}
-{% assign all_tags = "" | split: "" %}
+{% assign all_tags = "" %}
 
 {% for tag_list in raw_tags %}
   {% assign all_tags = all_tags | concat: tag_list %}
@@ -15,9 +15,9 @@ layout: post
 {% for tag in unique_tags %}
   <h2>{{ tag }}</h2>
   <ul>
-    {% for item in site.guides %}
-      {% if item.tags contains tag %}
-        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+    {% for guide in site.guides %}
+      {% if guide.tags contains tag %}
+        <li><a href="{{ guide.url | relative_url }}">{{ guide.title }}</a></li>
       {% endif %}
     {% endfor %}
   </ul>
