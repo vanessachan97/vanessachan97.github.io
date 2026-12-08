@@ -8,7 +8,8 @@ layout: post
 <div>
   <ul>
     {% assign page_category = page.categories | first %}
-    {% for guide in site.guides %}
+    {% assign guides = site.guides | where: 'gindex', 'true' | compact %}
+    {% for guide in guides %}
       {% if guide.categories contains page_category %}
       <li>
         <strong>
