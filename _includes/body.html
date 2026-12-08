@@ -30,6 +30,7 @@
                            <li>
                                <a class="post-link" href="{{ guide.url | prepend: site.baseurl }}"> {{ guide.title }}</a>
                            </li>
+                           {% else %}
                            {% endif %}
                            {% endfor %}
                        </ul>
