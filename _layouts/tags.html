@@ -6,7 +6,7 @@ layout: post
 {% for tag in site.tags %}
   <h3>{{ tag[0] }}</h3>
   <ul>
-    {% assign guides = site.guides %}
+    {% assign guides = site.guides | where: 'gindex', 'true' %}
     {% for guide in guides %}
     {% if guide.tags contains tag[0] %}
       <li><a href="{{ guide.url }}">{{ guide.title }}</a></li>
@@ -24,7 +24,8 @@ layout: post
     <h3>In #{{ tag_name }}:</h3>
     <a name="{{ tag_name }}"></a>
     <ul>
-      {% for guide in site.guides %}
+      {% assign guides = site.guides | where: 'gindex', 'true' %}
+      {% for guide in guides %}
       {% if guide.tags contains tag_name %}
      <li>
        <strong>
