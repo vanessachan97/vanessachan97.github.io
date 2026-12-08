@@ -1,11 +1,12 @@
 ---
 layout: post
 ---
-
-{% for tag in site.tags %}
-  <h3># {{ tag[0] }}</h3>
+{% assign tags = site.tags | first %}
+{% assign posts = site.tags | last %}
+{% for tag in tags %}
+  <h3># {{ tag }}</h3>
   <ul>
-    {% for post in tag[1] %}
+    {% for post in posts %}
       <li><a href="{{ post.url }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
