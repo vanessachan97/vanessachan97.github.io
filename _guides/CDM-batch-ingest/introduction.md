@@ -1,4 +1,5 @@
 ---
+layout: post
 title: Batch Ingestion in OCLC's CONTENTdm
 date: 2026-12-20
 guide: 02
