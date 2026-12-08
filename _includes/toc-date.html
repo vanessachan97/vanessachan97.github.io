@@ -55,8 +55,10 @@
                     {% if collection.output %}
                         {% if collection.label == "posts" %}
                             {% assign reversed_posts = site[collection.label] | reverse %}
+                        {% elsif collection.label == "guides" %}
+                            {% assign reversed_posts = site[collection.label] | sort: "guide_order" %}
                         {% else %}
-                            {% assign reversed_posts = site[collection.label] %}
+                            {% assign reversed_posts = site[collection.label]%}
                         {% endif %}
 
                         {% for post in reversed_posts %}
