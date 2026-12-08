@@ -3,45 +3,7 @@ layout: post
 ---
 {{ content }}
 
-{% for tag in site.tags %}
-  <h3>{{ tag[0] }}</h3>
-  <ul>
-    {% assign guides = site.guides | where: 'gindex', 'true' %}
-    {% for guide in guides %}
-    {% if guide.tags contains tag[0] %}
-      <li><a href="{{ guide.url }}">{{ guide.title }}</a></li>
-    {% endif %}
-    {% endfor %}
-  </ul>
-{% endfor %}
-
-<div id="tags-list">
-{% for tag in site.tags %}
-  {% assign tag_name = tag | first %}
-  {% assign tag_name_pretty = tag_name | replace: "-", " " | capitalize %}
-  <div class="tag-list">
-    <div id="#{{ tag_name | slugize }}"></div>
-    <h3>In #{{ tag_name }}:</h3>
-    <a name="{{ tag_name }}"></a>
-    <ul>
-      {% assign guides = site.guides | where: 'gindex', 'true' %}
-      {% for guide in guides %}
-      {% if guide.tags contains tag_name %}
-     <li>
-       <strong>
-         <a href="{{ guide.url | relative_url }}">
-           {{ guide.title | escape }}
-         </a>
-       </strong> - <em>{{ guide.date | date_to_long_string }}</em>
-     </li>
-      {% endif %}
-     {% endfor %}
-    </ul>
-  </div>
-{% endfor %}
-</div>
-
-{% assign docs_by_tags = site.documents | group_by: 'tags' %}
+{% assign docs_by_tags = site.documents | group_by: 'tag' | where: 'gindex', 'true' %}
 {% for tag in docs_by_tags %}
 <h2>{{ tag.name }}</h2>
 <ul>
