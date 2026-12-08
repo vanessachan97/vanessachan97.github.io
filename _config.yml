@@ -49,12 +49,12 @@ exclude:
   - _drafts
 
 collections:
-  sort_by: guide_order
   sections:
     output: false
   guides:
     output: true
     permalink: /:collection/:categories/:path/
+    sort_by: guide_order
   pages:
     output: true
     permalink: /:collection/:path/
