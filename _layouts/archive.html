@@ -2,7 +2,7 @@
 layout: post
 ---
 <div>
-  Search through all of my posts by tag!
+  Search through all of my guides by tag!
 </div> </br>
 
 <div id="tags-list">
@@ -14,14 +14,14 @@ layout: post
     <h3> In #{{ tag_name }}: </h3>
     <a name="{{ tag_name | slugize }}"></a>
     <ul>
-     {% for guide in site.tags[tag_name] %}
+     {% for post in site.tags[tag_name] %}
      <li>
        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
        <b>
-         <a href="{{ guide.url | relative_url }}">
-           {{ guide.title | escape }}
+         <a href="{{ post.url | relative_url }}">
+           {{ post.title | escape }}
          </a>
-       </b> - <i>{{ guide.date | date: date_format }}</i>
+       </b> - <i>{{ post.date | date: date_format }}</i>
      </li>
      {% endfor %}
     </ul>
