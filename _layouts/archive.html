@@ -18,10 +18,10 @@ layout: post
      {% for guide in site.tags[tag_name] %}
      <li>
        <strong>
-         <a href="{{ post.url | relative_url }}">
-           {{ post.title | escape }}
+         <a href="{{ guide.url | relative_url }}">
+           {{ guide.title | escape }}
          </a>
-       </strong> - <em>{{ post.date | date: "%b %-d, %Y" }}</em>
+       </strong> - <em>{{ guide.date | date: "%b %-d, %Y" }}</em>
      </li>
      {% endfor %}
     </ul>
