@@ -6,7 +6,7 @@ last-updated: 2026-12-07
 layout: post
 categories: topic-guides scholarly-communications
 guide: 01
-guide_order: 01.01
+guide_order: 20261200100
 tags: scholarly-communications faculty-assessment public-humanities community-engaged
 ---
 
