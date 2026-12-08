@@ -2,6 +2,7 @@
 last-updated: 2026-12-07
 guide: 02
 guide_order: 10
+layout: post
 ---
 
 ## Measuring Impact {#impact}
