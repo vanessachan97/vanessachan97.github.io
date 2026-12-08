@@ -1,0 +1,24 @@
+---
+layout: page
+---
+
+{{ content }}
+
+<h2>{{ page.list_title | default: "Guides" }}</h2>
+<div>
+  <ul>
+    {% assign page_category = page.categories | first %}
+    {% for guide in site.guides %}
+      {% if guide.categories contains page_category %}
+      <li>
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        <b>
+          <a href="{{ guide.url | relative_url }}">
+            {{ guide.title | escape }}
+          </a>
+        </b> - <i>{{ guide.date | date: date_format }}</i>
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</div>
