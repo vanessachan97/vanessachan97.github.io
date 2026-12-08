@@ -58,8 +58,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   categories:
-    output: true
-    permalink: /:path
+    permalink: /:collection/:categories:output_ext
   others:
     output: true
     permalink: /:collection/:path/
