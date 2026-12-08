@@ -57,6 +57,9 @@ collections:
   pages:
     output: true
     permalink: /:collection/:path/
+  categories:
+    output: true
+    permalink: /:path
   others:
     output: true
     permalink: /:collection/:path/
