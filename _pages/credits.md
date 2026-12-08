@@ -7,7 +7,7 @@ This website is a [fork](https://github.com/sighingnow/jekyll-gitbook/fork) of t
 
 [Jekyll-GitBook]: https://sighingnow.github.io/jekyll-gitbook
 [GHPages]: https://pages.github.com
-[3]: https://sighingnow.github.io/jekyll-gitbook/jekyll/2019-04-29-license.html
+[2]: https://sighingnow.github.io/jekyll-gitbook/jekyll/2019-04-29-license.html
 
 Guide structuring inspired by [paddycarver's solution][paddycarver] to [this StackOverflow post][nested-coll].
 
