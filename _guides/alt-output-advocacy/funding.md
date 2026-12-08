@@ -3,7 +3,7 @@ title: Funding Your Projects
 date: 2026-12-07
 last-updated: 2026-12-07
 guide: 01
-guide_order: 01.03
+guide_order: 20261200103
 categories: topic-guides scholarly-communications
 layout: post
 ---
