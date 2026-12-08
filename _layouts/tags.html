@@ -3,7 +3,7 @@ layout: post
 ---
 {{ content }}
 
-{% assign site_tags = site.documents | group_by: 'tags' | compact %}
+{% assign site_tags = site.documents | group_by: 'tags' | compact | uniq %}
 {% for tag in site_tags %}
 <h2>{{ tag.name }}</h2>
 <ul>
