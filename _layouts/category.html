@@ -7,7 +7,7 @@ layout: post
 <h2>{{ page.list_title | default: "Guides" }}</h2>
 <div>
   <ul>
-    {% assign page_category = page.categories | first %}
+    {% assign page_category = page.category | first %}
     {% for guide in site.guides %}
       {% if guide.categories contains page_category %}
       <li>
