@@ -4,10 +4,11 @@ layout: post
 {%- if page.categories -%}
 <strong>Categories</strong>:
     {% for category in page.categories %}
-        <a href="{{site.baseurl}}/{{category}}">
+        <a href="{{site.baseurl}}/categories/{{category}}">
             {{ category }}
         </a>
     {% endfor %}
+<br>
 {%- endif -%}
 {%- if page.tags -%}
 <strong>Tags</strong>:
@@ -16,6 +17,7 @@ layout: post
             #{{ tag }}
         </a>
     {% endfor %}
+<br>
 {%- endif -%}
 <em>Last updated</em>: {{ page.last-updated }}
 <hr>
