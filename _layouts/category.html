@@ -2,19 +2,22 @@
 layout: post
 ---
 
-{% for category in site.categories %}
-  {% assign c = category | first %}
-  {% assign posts = category | last %}
+{{ content }}
 
-{{ c | downcase }}
-<ul>
-{% for post in posts %}
-  {% if post.categories contains c %}
-  <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-    <span class="date">{{ post.date | date: "%B %-d, %Y"  }}</span>
-  </li>
-  {% endif %}
-{% endfor %}
-</ul>
-{% endfor %}
+<h2>{{ page.list_title | default: "Guides" }}</h2>
+<div>
+  <ul>
+    {% assign page_category = page.categories | first %}
+    {% for guide in site.guides %}
+      {% if guide.categories contains page_category %}
+      <li>
+        <strong>
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
+        </strong> - <em>{{ post.date }}</em>
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</div>
