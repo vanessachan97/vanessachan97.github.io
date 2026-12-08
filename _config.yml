@@ -53,7 +53,8 @@ collections:
     output: false
   guides:
     output: true
-    permalink: /:collection/:categories/:path
+    sort_by: guide_order
+    permalink: /:collection/:categories/:path/
   pages:
     output: true
     permalink: /:collection/:path/
