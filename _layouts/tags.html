@@ -28,10 +28,10 @@ layout: post
       {% if guide.tags contains tag_name %}
      <li>
        <strong>
-         <a href="{{ post.url | relative_url }}">
-           {{ post.title | escape }}
+         <a href="{{ guide.url | relative_url }}">
+           {{ guide.title | escape }}
          </a>
-       </strong> - <em>{{ post.date | date: date_format }}</em>
+       </strong> - <em>{{ guide.date | date_to_long_string }}</em>
      </li>
       {% endif %}
      {% endfor %}
