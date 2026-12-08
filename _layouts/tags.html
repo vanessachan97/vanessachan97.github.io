@@ -3,10 +3,10 @@ layout: post
 ---
 {{ content }}
 
-{% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq %}
+{% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq | sort: 'name' %}
 {% for tag in tags %}
 <div id="#{{ tag }}">
-  <h3>{{ tag }}</h3>
+  {{ tag }}
   <ul>
   {% for guide in site.guides %}
     {% if guide.tags contains tag %}
