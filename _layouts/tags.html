@@ -3,28 +3,6 @@ layout: post
 ---
 {{ content }}
 
-{% assign site_tags = site.documents | group_by: 'tags' | compact | uniq %}
-{% for tag in site_tags %}
-<h2>{{ tag.name }}</h2>
-<ul>
-    {% for guide in site.guides %}
-    {% if guide.tags contains tag.name %}
-    <li><a href="{{ guide.url }}">{{ guide.title }}</a></li>
-    {% endif %}
-    {% endfor %}
-</ul>
-{% endfor %}
-
-{% assign docs_by_tags = site.documents | group_by: 'tags' %}
-{% for tag in docs_by_tags %}
-<h2>{{ tag.name }}</h2>
-<ul>
-    {% for item in tag.items %}
-    <li><a href="{{ item.url }}">{{ item.title }}</a></li>
-    {% endfor %}
-</ul>
-{% endfor %}
-
 {% assign tags =  site.guides | map: 'tags' | join: ','  | split: ',' | uniq %}
 {% for tag in tags %}
   <h3>{{ tag }}</h3>
