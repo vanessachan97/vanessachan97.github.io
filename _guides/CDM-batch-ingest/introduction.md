@@ -7,3 +7,5 @@ index: true
 categories: [how-to-guides]
 tags: [digital collections, software, CONTENTdm]
 ---
+
+Placeholder page to check categories and tags functionality.
