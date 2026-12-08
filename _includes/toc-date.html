@@ -62,9 +62,9 @@
                         {% endif %}
 
                         {% for post in reversed_posts %}
-                            {% if page.url == post.url and post.gindex == 'true' %}
+                            {% if post.gindex == 'true' and page.url == post.url %}
                             <li class="chapter active gindex" data-level="1.2" data-path="{{site.baseurl}}{{post.url}}">
-                            {% elsif page.url == post.url %}
+                            {% elsif post.gindex == '' and page.url == post.url %}
                             <li class="chapter active" data-level="1.2" data-path="{{site.baseurl}}{{post.url}}">
                             {% elsif post.gindex == 'true' and page.url != post.url %}
                             <li class="chapter gindex" data-level="1.1" data-path="{{site.baseurl}}{{post.url}}">
