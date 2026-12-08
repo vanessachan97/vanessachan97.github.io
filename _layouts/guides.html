@@ -1,7 +1,15 @@
 ---
 layout: post
 ---
-<strong>Categories</strong>: {{ page.categories }} <br>
+{%- if page.categories -%}
+<strong>Categories</strong>:
+    {% for category in page.categories %}
+        <a href="{{site.baseurl}}/{{category}}">
+            {{ category }}
+        </a>
+    {% endfor %}
+{%- endif -%}
+ {{ page.categories }} <br>
 {%- if page.tags -%}
 <strong>Tags</strong>:
     {% for tag in page.tags %}
