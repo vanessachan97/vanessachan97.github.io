@@ -3,7 +3,7 @@ layout: post
 ---
 {{ content }}
 
-{% assign docs_by_tags = site.documents | group_by: 'tag' | where: 'gindex', 'true' %}
+{% assign docs_by_tags = site.documents | group_by: 'tag' %}
 {% for tag in docs_by_tags %}
 <h2>{{ tag.name }}</h2>
 <ul>
