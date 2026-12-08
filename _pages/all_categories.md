@@ -1,5 +1,5 @@
 ---
 title: All Categories
 layout: category
-categories: category
+categories: category_page
 ---
