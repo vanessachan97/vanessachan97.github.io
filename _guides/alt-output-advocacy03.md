@@ -1,9 +1,12 @@
 ---
 title: Funding Your Projects
+date: 2026-12-07
 last-updated: 2026-12-07
 guide: 01
-guide_order: 03
+guide_order: 01.03
+layout: post
 ---
+
 ## General resources
 
 ### UBC funding resources and opportunities
