@@ -1,10 +1,10 @@
 ---
+title: Further Reading
 last-updated: 2026-12-07
 guide: 01
 guide_order: 05
+layout: post
 ---
-
-# Further Reading
 
 The following documents and guides were used as references for creating this guide. Consult these links for further information.
 
