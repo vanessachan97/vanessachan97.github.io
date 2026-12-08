@@ -4,6 +4,7 @@ date: 2026-12-07
 last-updated: 2026-12-07
 guide: 01
 guide_order: 01.05
+categories: topic-guides scholarly-communications
 layout: post
 ---
 
