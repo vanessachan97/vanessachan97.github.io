@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Batch Ingestion in OCLC's CONTENTdm
+title: Batch Ingestion with CONTENTdm Project Client
 author: Vanessa Chan
 date: 2026-12-08
 guide: 02
