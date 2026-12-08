@@ -7,6 +7,7 @@ guide_order: 202612000200
 index: true
 categories: [how-to-guides]
 tags: [digital collections, software, CONTENTdm]
+author: Vanessa Chan
 ---
 
 Placeholder page to check categories and tags functionality.
