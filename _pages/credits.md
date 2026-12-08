@@ -9,9 +9,4 @@ This website is a [fork](https://github.com/sighingnow/jekyll-gitbook/fork) of t
 [GHPages]: https://pages.github.com
 [2]: https://sighingnow.github.io/jekyll-gitbook/jekyll/2019-04-29-license.html
 
-Guide structuring inspired by [paddycarver's solution][paddycarver] to [this StackOverflow post][nested-coll].
-
-[nested-coll]: https://stackoverflow.com/questions/37277738/can-i-create-nested-collections-in-jekyll
-[paddycarver]: https://github.com/paddycarver/jekyll-nested-collections-example/tree/master
-
-Linking [Tags](https://emmatheeng.github.io/projects/blog_setup/blog-tags.html) and [Categories](https://emmatheeng.github.io/projects/blog_setup/blog-categories.html) based on [Emma the Eng](https://emmatheeng.github.io/)'s tutotrials.
+Linking [Tags](https://emmatheeng.github.io/projects/blog_setup/blog-tags.html) and [Categories](https://emmatheeng.github.io/projects/blog_setup/blog-categories.html) based on [Emma the Eng](https://emmatheeng.github.io/)'s tutorials. With tag page tweaking to adjust for collections pages using this [Stack Overflow answer by David Jacquel](https://stackoverflow.com/a/36979311).
