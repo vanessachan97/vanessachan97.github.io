@@ -1,5 +1,5 @@
 # Configurations
-title:            Vanessa's Guides
+title:            Guides
 longtitle:        Vanessa Chan's GitHub Guides
 author:           Vanessa Chan
 description: >
@@ -57,8 +57,6 @@ collections:
   pages:
     output: true
     permalink: /:collection/:path/
-  categories:
-    permalink: /:collection/:categories:output_ext
   others:
     output: true
     permalink: /:collection/:path/
@@ -73,7 +71,7 @@ defaults:
       path: "" # Targets all files in the collection
       type: "guides" # Must match the exact collection name
     values:
-      layout: "guides"
+      layout: "post"
       author: "Vanessa Chan"
 
 page_width: 800px
