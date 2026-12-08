@@ -4,7 +4,7 @@ author: Vanessa Chan
 date: 2026-12-08
 last-updated: 2026-12-07
 layout: post
-categories: topic-guides scholarly-communications
+categories: [topic-guides, scholarly-communications]
 gindex: true
 guide: 01
 guide_order: 20261200100
