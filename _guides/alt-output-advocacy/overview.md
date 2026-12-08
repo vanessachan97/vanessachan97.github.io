@@ -8,7 +8,7 @@ categories: topic-guides scholarly-communications
 gindex: true
 guide: 01
 guide_order: 20261200100
-tags: scholarly-communications faculty-assessment public-humanities community-engaged
+tags: [scholarly-communications, faculty-assessment, public-humanities, community-engaged]
 ---
 
 ## About this guide
