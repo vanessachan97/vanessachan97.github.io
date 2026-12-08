@@ -8,7 +8,9 @@ layout: post
   <ul>
     {% assign guides = site.guides %}
     {% for guide in guides %}
+    {% if guide.tags contains tag[0] %}
       <li><a href="{{ guide.url }}">{{ guide.title }}</a></li>
+    {% endif %}
     {% endfor %}
   </ul>
 {% endfor %}
