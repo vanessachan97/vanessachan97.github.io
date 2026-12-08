@@ -3,7 +3,7 @@ title: Measuring Impact
 date: 2026-12-07
 last-updated: 2026-12-07
 guide: 01
-guide_order: 01.02
+guide_order: 1002
 categories: topic-guides scholarly-communications
 layout: post
 ---
