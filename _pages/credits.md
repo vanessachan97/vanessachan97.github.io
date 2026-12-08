@@ -13,3 +13,5 @@ Guide structuring inspired by [paddycarver's solution][paddycarver] to [this Sta
 
 [nested-coll]: https://stackoverflow.com/questions/37277738/can-i-create-nested-collections-in-jekyll
 [paddycarver]: https://github.com/paddycarver/jekyll-nested-collections-example/tree/master
+
+Linking [Tags](https://emmatheeng.github.io/projects/blog_setup/blog-tags.html) and [Categories](https://emmatheeng.github.io/projects/blog_setup/blog-categories.html) based on [Emma the Eng](https://emmatheeng.github.io/)'s tutotrials.
