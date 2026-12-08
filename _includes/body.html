@@ -21,14 +21,14 @@
                         {% if page.categories %}
                             <strong>Categories</strong>:
                             {% for category in page.categories %}
-                                <a href="{{ site.baseurl }}/categories/{{ category }}">{{ category | join: ", "}}</a>
+                                <a href="{{ site.baseurl }}/categories/{{ category }}">{{ category }}</a>
                             {% endfor %}
                         <br>
                         {% endif %}
                         {% if page.tags %}
                             <strong>Tags</strong>:
                             {% for tag in page.tags %}
-                                <a href="{{site.baseurl}}/pages/all_tags#{{ tag | slugize }}">#{{ tag }}</a>
+                                <a href="{{site.baseurl}}/others/all_tags#{{ tag | slugize }}">#{{ tag }}</a>
                             {% endfor %}
                         <br>
                         {%- endif -%}
