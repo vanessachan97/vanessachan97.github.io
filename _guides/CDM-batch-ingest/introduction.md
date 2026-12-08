@@ -2,10 +2,10 @@
 layout: post
 title: Batch Ingestion in OCLC's CONTENTdm
 author: Vanessa Chan
-date: 2026-12-20
+date: 2026-12-08
 guide: 02
 guide_order: 20261200200
-index: true
+gindex: true
 categories: [how-to-guides]
 tags: [digital collections, software, CONTENTdm]
 ---
