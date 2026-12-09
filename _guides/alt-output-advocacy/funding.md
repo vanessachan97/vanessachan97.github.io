@@ -46,3 +46,4 @@ layout: post
 ### Pop pedagogies
 - **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only)
 - The cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/)
+- [Teaching and Learning Enhancement Fund](https://tlef.ubc.ca/application/tlef-criteria/): UBC Vancouver faculty, staff and students are eligible to apply as Principal Applicants for Small TLEF Innovation Project funding--a student and a faculty member may co-apply. Resulting materials must be available for re-use within UBC.
