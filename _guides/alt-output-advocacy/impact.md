@@ -1,7 +1,7 @@
 ---
 title: Measuring Impact
-date: 2026-12-07
-last-updated: 2026-12-07
+date: 2026-12-10
+last-updated: 2026-12-09
 guide: 01
 guide_order: 20261200102
 categories: topic-guides scholarly-communications
