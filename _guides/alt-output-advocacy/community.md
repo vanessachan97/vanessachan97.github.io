@@ -35,6 +35,7 @@ ____
 - [Resarch Impact Canada](https://researchimpact.ca/): network dedicated to maximizing the impact of research for the public good
 - [Canadian Knowledge Transfer and Exchange Community of Practice](https://ktecop.ca/): free-to-join organization dedicated to knowledge transfer and exchange
 - [Canadian Evaluation Society (CES)](https://evaluationcanada.ca/): national network promoting the development of evaluation theory and practice, which operates the [Canadian Journal of Program Evaluation](https://ces.journals.uvic.ca/index.php/cjpe/index)
+- [Community Scholars Program](https://www.lib.sfu.ca/about/overview/services-you/community-scholars)
 
 ____
 
