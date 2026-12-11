@@ -32,11 +32,12 @@ _____
   - [Internal and External Awards for Faculty](https://research.ubc.ca/support-researchers/prizes-awards)
 - [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
 
-#### Funding pop pedagogies on the Vancouver campus
-
-Aside from the cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/), you might consider:
-- [Teaching and Learning Enhancement Fund](https://tlef.ubc.ca/application/tlef-criteria/): UBC Vancouver faculty, staff and students are eligible to apply as Principal Applicants for Small TLEF Innovation Project funding--a student and a faculty member may co-apply. Resulting materials must be available for re-use within UBC.
-- **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only)
+> #### Funding pop pedagogies on the Vancouver campus
+> 
+> Aside from the cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/), you might consider:
+> - [Teaching and Learning Enhancement Fund](https://tlef.ubc.ca/application/tlef-criteria/): UBC Vancouver faculty, staff and students are eligible to apply as Principal Applicants for Small TLEF Innovation Project funding--a student and a faculty member may co-apply. Resulting materials must be available for re-use within UBC.
+> - **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only)
+{: .block-tip}
 
 #### Funding for students
 
