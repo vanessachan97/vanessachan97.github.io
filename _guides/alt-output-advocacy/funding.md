@@ -44,20 +44,20 @@ _____
 #### Funding for students
 
 - [Public Humanities Hub funding](https://publichumanities.ubc.ca/funding/) for graduate students, staff, and faculty in the Faculties of Arts, Law, and Education at UBC
-- [Centre for Community Engaged Learning - Student Grants](https://ccel.ubc.ca/students/ccel-grants/)
-- **UBC Community Engagement** [list of awards & funding](https://communityengagement.ubc.ca/resources/awards-funding/)
+- Centre for Community Engaged Learning - [Student Grants](https://ccel.ubc.ca/students/ccel-grants/)
+- **Community Engagement** [list of awards & funding](https://communityengagement.ubc.ca/resources/awards-funding/)
   - [Community-University Engagement Support (CUES) Fund](https://communityengagement.ubc.ca/our-work/cues-fund/)
   - [Community Engagement Partnership Recognition and Exploration (PRE) Fund](https://communityengagement.ubc.ca/our-work/partnership-recognition-and-exploration-fund/)
 - [Walter Gage Memorial Fund](https://students.ubc.ca/campus-life/involved/funding-project/walter-gage-memorial-fund/)
 
 ### External grants and awards
 
-- [Community-Based Research Canada Awards](https://www.communityresearchcanada.ca/awards)
-- [Social Sciences Research Council - Fellowships and Grants](https://www.ssrc.org/fellowships-and-grants/)
+- Community-Based Research Canada [Awards](https://www.communityresearchcanada.ca/awards)
+- Social Sciences Research Council - [Fellowships and Grants](https://www.ssrc.org/fellowships-and-grants/)
 
 #### External funding for students
 
-- Explore the [award opportunities listed by the Faculty of Graduate and Postdoctoral Studies](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities)
+- Explore the [award opportunities listed](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities) by the Faculty of Graduate and Postdoctoral Studies
 - [Research Impact Canada Award](https://researchimpact.ca/kmb-research/ric-award/) for graduate students (Master's and Doctorate)
 - [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/)
 - [Trudeau Foundation Doctoral Scholarship](https://www.trudeaufoundation.ca/become-a-scholar/)
