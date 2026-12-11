@@ -22,6 +22,8 @@ layout: post
 - **Part of the arts-based research stream?** Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
 - [Supporting Research Impact in Grant Applications](https://researchimpact.ca/resources/supporting-research-impact-in-grant-applications/) - Research Impact Canada webinar with Dr. David Phipps from February 12, 2019
 
+_____
+
 ## Seeking funding sources
 
 ### UBC funding opportunities
