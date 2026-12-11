@@ -8,7 +8,7 @@ categories: topic-guides scholarly-communications
 layout: post
 ---
 
-> This portion of the advocacy guide primarily links to resources for finding funding through and outside of UBC. It also provides a handful of resources on grant writing.
+> This portion of the advocacy guide primarily links to resources for finding funding through and outside of UBC. It also provides a handful of resources on writing grant applications.
 
 ## Seeking funding sources
 
