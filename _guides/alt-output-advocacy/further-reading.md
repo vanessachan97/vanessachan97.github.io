@@ -52,6 +52,6 @@ The following documents and guides were used as references for creating this gui
 - [Documenting the Impact of the Public Humanities in Higher Education: A Toolkit](https://nhalliance.org/wp-content/uploads/2023/05/Impact_Research_Toolkit_FINAL.pdf) by Younger Oliver for the National Humanities Alliance
 
 ### Arts-based research
-[Ground Works from the Alliance for the Arts in Research Universities (a2ru)](https://a2ru.org/groundworks/) is a curated and peer-reviewed collection of arts-based, collaborative research.
+- [Ground Works from the Alliance for the Arts in Research Universities (a2ru)](https://a2ru.org/groundworks/) is a curated and peer-reviewed collection of arts-based, collaborative research.
 - [Toolkit for RCRC: Summary of Issues in Responsible Conduct in Research-Creation and Proposed Tools for Reflection](http://hdl.handle.net/1866/20924) by Cynthia Noury, Marianne Cloutier, and Marie-Christine Royhttp://hdl.handle.net/1866/20924
 - [Best Practices for Working Creatively with Personal Data](https://www.knowthyself.ualberta.ca/ktvr_bp_guidelines/)
