@@ -82,6 +82,8 @@ The following is a showcase of policies and frameworks for evaluating alternativ
 - [Qualitative Quality: Eight “Big-Tent” Criteria for Excellent Qualitative Research](https://doi.org/10.1177/1077800410383121) by Sarah J. Tracy in *Qualitative Inquiry*
 - [Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion](Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion.)
 - [Research Impact in Visual and Performing Arts: Addressing Challenges and Developing Best Practices for Faculty Tenure and Promotion](https://doi.org/10.1080/10588167.2026.2652481) by Amanda DuBose, Brenna Helmstutler, and Anita Kuiken in *Music Reference Services Quarterly*
+- [Reimagining tenure and promotion for creative faculty: the *Creative Scholarship Pathways Framework*](https://doi.org/10.1080/15358593.2022.2113424) by Serena Miller in *Review of Communication*
+- 
 
 #### Specific media
 - [UFVA Policy Statement: Evaluation of Creative Activities for Tenure and/or Promotion](https://www.jstor.org/stable/10.5406/jfilmvideo.71.2.0047) from the University Film and Video Association
