@@ -18,14 +18,14 @@ Traditionally, this has been measured with **quantitative metrics**, such as cit
  - Refer to the DORA [Guidance on the responsible use of quantitative indicators in research assessment](https://zenodo.org/doi/10.5281/zenodo.10979643) for an outline of the limitations of popular indicators.
 - You can read more about these metrics in the [Research Impact][LibGuide_ResearchImpact] guide.
 
-**Research impact metrics are used in researcher evaluation for tenure and promotion reviews, grant applications, and award or scholarship nominations.** The Federation for the Humanities and Social Sciences has recommended diverse and flexible impact indicators that include qualitative methods.
+**Research impact metrics are used in researcher evaluation for tenure and promotion reviews, grant applications, and award or scholarship nominations.** The Federation for the Humanities and Social Sciences has recommended diverse and flexible impact indicators that include qualitative methods.[^1]
 
 > This portion of the advocacy guide largely focuses on resources for qualitative measurements and expressions of impact, with emphasis on resources for advocacy relating to tenure and promotion review. Grant writing resources are in the section that follows.
 
-- [Approaches to Assessing Impacts in the Humanities and Social Sciences](https://www.federationhss.ca/en/approaches-assessing-impacts-humanities-and-social-sciences) report from the Federation for the Humanities and Social Sciences by Peter Severinson, or see its [associated webinar](https://www.federationhss.ca/en/assessing-impacts-hss).
 - [Research Impact Categories and Example of Relevant Indicators](https://prizes.research.ubc.ca/resources/research-impact) compiled by the UBC Office of Research Prizes & Awards
 
 [LibGuide_ResearchImpact]: https://guides.library.ubc.ca/researchimpact
+[^1]: [Approaches to Assessing Impacts in the Humanities and Social Sciences](https://www.federationhss.ca/en/approaches-assessing-impacts-humanities-and-social-sciences) report from the Federation for the Humanities and Social Sciences by Peter Severinson, or see its [associated webinar](https://www.federationhss.ca/en/assessing-impacts-hss).
 
 _____
 
