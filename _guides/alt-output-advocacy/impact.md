@@ -68,6 +68,7 @@ The following is a showcase of policies and frameworks for evaluating alternativ
 ### Assessment frameworks for community-engaged projects and public scholarship
 
 - [Rewarding Community-Engaged Scholarship in Promotion and Tenure](https://communityengagement.ubc.ca/pt/)
+- [Recognizing Excellence in Community Engaged Scholarship: Support for Faculty Promotion, Tenure & Merit](https://www.uvic.ca/equity/assets/docs/scholarship.pdf) by Dr. Crystal Tremblay for the Office of Vice President Research at the University of Victoria
 - [Documenting and Assessing Engaged Scholarship and Impact for Tenure and Promotion](https://www.cesinstitute.ca/documenting-and-assessing-engaged-scholarship-and-impact-tenure-and-promotion) by Dr. Cathy Jordan from the University of Minnesota and CES4Health
 - [How to Incorporate Community-Engaged Scholarship into Your Assessment of Faculty: A Guide for Tenure and Promotion Committees and External Reviewers](https://www.asanet.org/wp-content/uploads/2025/04/How-to-Incorporate-Community-Engaged-Scholarship-into-Your-Assessment-of-Faculty-A-Guide-for-Tenure-and-Promotion-Committees-and-External-Reviewers.pdf) from the American Sociological Association
 - [Coalition for Community Writing Promotion and Tenure Resources](https://communitywriting.org/promotion-and-tenure-resources/) includes resources for faculty self-advocacy and for initiating governance changes that support community-engaged practices
