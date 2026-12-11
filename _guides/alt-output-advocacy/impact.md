@@ -42,11 +42,10 @@ These are some resources for framing, writing, or presenting narratives that dem
 
 **Narrative CVs are a "CV format that provides structured written descriptions of academics' or researchers' contributions and achievements that reflect a broad range of relevant skills and experiences."[^2]**
 
-The Canadian federal granting agencies have introduced the [Tri-agency CV](https://cihr-irsc.gc.ca/e/53574.html), a form of narrative CV that allows grant applicants to connect the funding opportunity to their experiences in and out of academia. The tri-agencies have provided [guidance for writing narrative CVs](https://cihr-irsc.gc.ca/lms/e/app/TCV-LearningTool/) and for [reviewing the CVs](https://cihr-irsc.gc.ca/e/54339.html).
+> The Canadian federal granting agencies have introduced the [Tri-agency CV](https://cihr-irsc.gc.ca/e/53574.html), a form of narrative CV that allows grant applicants to connect the funding opportunity to their experiences in and out of academia. The tri-agencies have provided [guidance for writing narrative CVs](https://cihr-irsc.gc.ca/lms/e/app/TCV-LearningTool/) and for [reviewing the CVs](https://cihr-irsc.gc.ca/e/54339.html).
 
 - A comprehensive list of library collections, tools, and other resources can be found on the [Research Impact Canada page on narrative CVs](https://researchimpact.ca/resources/narrative-cv/).
   - Of note on the list above is the [University of Calgary's Tri-Agency Narrative CV Guide](https://tcvguide.ca/).
 - [Writing and Evaluating Narrative CVs - Breaking Barriers in Research Funding Applications](https://doi.org/10.15126/901716 ) by Fabio Fasoli, Hannah L Frith, Susan Hutton, and Noelia Estella Donata Noel suggests that narrative CVs that express more ownership and agency are more favoured by reviewers and provides examples for rephrasing CV language
 
-[^2]: Fritch et al. Using Narrative CVs: Identifying shared objectives and monitoring effectiveness. (2024). FORGEN COP, Science Foundation Ireland, The Declaration on
-Research Assessment, UK Research and Innovation, Swiss National Science Foundation and the University of Bristol, Elizabeth Blackwell Institute for Health Research. [DOI: 10.5281/zenodo.10845837](https://doi.org/10.5281/zenodo.10845837)
+[^2]: Fritch et al. Using Narrative CVs: Identifying shared objectives and monitoring effectiveness. (2024). FORGEN COP, Science Foundation Ireland, The Declaration on Research Assessment, UK Research and Innovation, Swiss National Science Foundation and the University of Bristol, Elizabeth Blackwell Institute for Health Research. [DOI: 10.5281/zenodo.10845837](https://doi.org/10.5281/zenodo.10845837)
