@@ -8,7 +8,7 @@ categories: topic-guides scholarly-communications
 layout: post
 ---
 
-> This portion of the advocacy guide largely focuses on resources for qualitative measurements and expressions of research impact, with emphasis on resources for advocacy relating to tenure and promotion review. Grant writing resources are in the section that follows.
+> This portion of the advocacy guide largely focuses on resources for qualitative measurements and expressions of research impact, with emphasis on resources for advocacy relating to tenure and promotion review. Grant writing resources are in [the section that follows](https://vanessachan97.github.io{% link _guides/alt-output-advocacy/funding.md %}).
 
 ## Why does research impact matter for the Pop Culture Cluster?
 
