@@ -35,7 +35,7 @@
                 <div class="body-inner">
                     {%- include body.html -%}
 
-                    {% if page.guide and page.gindex != "true" %}
+                    {% if page.guide and page.gindex == nil %}
                     Last updated by {{ page.author }} on {{ page.last-updated | date: "%Y-%m-%d" }}.
                     {% endif %}
                     
