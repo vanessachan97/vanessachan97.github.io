@@ -63,3 +63,4 @@ ____
 
 > #### Part of the arts-based research stream?
 > Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
+{: .block-tip}
