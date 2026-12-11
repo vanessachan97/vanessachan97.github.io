@@ -36,7 +36,7 @@
                     {%- include body.html -%}
 
                     {% if page.guide and gindex != "true" %}
-                    Last updated by {{ page.author }} on {{ page.date | date: "%Y-%m-%d" }}.
+                    Last updated by {{ page.author }} on {{ page.last-updated | date: "%Y-%m-%d" }}.
                     {% endif %}
                     
                     {% if page.previous %}
