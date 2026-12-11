@@ -14,7 +14,7 @@ layout: post
 
 - **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
 - **Need application support?** Reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators)
-- **Request a workshop** on [applying for grants with the UBC Centre for Community Engaged Learning](https://ccel.ubc.ca/workshops/applying-for-a-grant/)
+- **Request a workshop** on [applying for grants](https://ccel.ubc.ca/workshops/applying-for-a-grant/) with the UBC Centre for Community Engaged Learning
 
 ### External resources
 
