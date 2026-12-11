@@ -19,8 +19,11 @@ layout: post
 ### External resources
 
 - [Purdue OWL guide on grant writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html)
-- **Part of the arts-based research stream?** Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
 - [Supporting Research Impact in Grant Applications](https://researchimpact.ca/resources/supporting-research-impact-in-grant-applications/) - Research Impact Canada webinar with Dr. David Phipps from February 12, 2019
+
+> #### Part of the arts-based research stream?
+> Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
+{ .block-warning }
 
 _____
 
@@ -37,7 +40,7 @@ _____
 > Aside from the cluster's very own [Pop Pedagogies Award](https://pop-culture.arts.ubc.ca/pop-pedagogies/award/), you might consider:
 > - [Teaching and Learning Enhancement Fund](https://tlef.ubc.ca/application/tlef-criteria/): UBC Vancouver faculty, staff and students are eligible to apply as Principal Applicants for Small TLEF Innovation Project funding--a student and a faculty member may co-apply. Resulting materials must be available for re-use within UBC.
 > - **Interested in community-engaged classrooms?** Try the [Centre for Community Engaged Learning - Advancing Community Engaged Learning Fund](https://ccel.ubc.ca/faculty/advancing-community-engaged-learning-fund/) (UBC Vancouver faculty or staff only)
-{: .block-tip}
+{: .block-warning}
 
 #### Funding for students
 
