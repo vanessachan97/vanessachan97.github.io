@@ -79,6 +79,7 @@ The following is a showcase of policies and frameworks for evaluating alternativ
 - [Assessing ‘quality’ in practice-based research](https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/) blog post by Emily Pringle in Practitioner Research in the Art Museum
 - [Qualitative Quality: Eight “Big-Tent” Criteria for Excellent Qualitative Research](https://doi.org/10.1177/1077800410383121) by Sarah J. Tracy in *Qualitative Inquiry*
 - [Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion](Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion.)
+- [Research Impact in Visual and Performing Arts: Addressing Challenges and Developing Best Practices for Faculty Tenure and Promotion](https://doi.org/10.1080/10588167.2026.2652481) by Amanda DuBose, Brenna Helmstutler, and Anita Kuiken in *Music Reference Services Quarterly*
 
 #### Specific media
 - [UFVA Policy Statement: Evaluation of Creative Activities for Tenure and/or Promotion](https://www.jstor.org/stable/10.5406/jfilmvideo.71.2.0047) from the University Film and Video Association
