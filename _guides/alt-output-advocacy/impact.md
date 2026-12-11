@@ -1,74 +1,49 @@
 ---
 title: Measuring Impact
 date: 2026-12-10
-last-updated: 2026-12-09
+last-updated: 2026-12-10
 guide: 01
 guide_order: 20261200102
 categories: topic-guides scholarly-communications
 layout: post
 ---
 
-> ##### WARNING
->
-> Everything in this section is under construction!
-{: .block-warning }
+## Why does research impact matter for the Pop Culture Cluster?
 
-### What is research impact?
-[UBC Databases of Internal and External Awards for Faculty](https://research.ubc.ca/support-researchers/prizes-awards)
-[](https://www.lib.uoguelph.ca/scholarship-publishing/track-your-research-impact/research-metrics/)
-[](https://sfdora.org/resource/quantitative-methods-in-research-evaluation-citation-indicators-altmetrics-and-artificial-intelligence/)
-[](https://sfdora.org/resource/guidance-on-the-responsible-use-of-quantitative-indicators-in-research-assessment/)
-[](https://sfdora.org/resource/what-is-the-h-index-and-what-are-its-limitations-or-stop-using-the-h-index/)
-[Federation for the Humanities and Social Sciences](https://sfdora.org/resource/federation-for-the-humanities-and-social-sciences-federation-des-sciences-humaines/)
-[Leiden Manifesto](https://www.nature.com/articles/520429a) / [](https://sfdora.org/resource/the-leiden-manifesto-for-research-metrics/)
-[](http://hdl.handle.net/2262/98474)
-[](https://library.uwinnipeg.ca/research/dissemination/research-impact.html)
+Research impact refers to the reach and significance of scholarly research and outcomes.
 
-#### Why does research impact matter for the Pop Culture Cluster?
+Traditionally, this has been measured with quantitative metrics, such as citation counts and journal impact factors. Emerging alternative metrics ("altmetrics") examine scholars' reach beyond academia, but are still limited to quantitative measures (e.g., mentions on social media, number of downloads, etc.).
 
-##### Research evaluation in promotion and tenure
-[Tenure at UBC](https://hr.ubc.ca/working-ubc/faculty-resources/tenure-and-faculty-appointments)
-[](https://hr.ubc.ca/sites/default/files/documents/SAC_Guide.pdf)
-[](https://hr.ubc.ca/sites/default/files/wp-content/blogs.dir/7/files/Checklist-for-Heads-Tenure-and-Promotion.pdf)
-[](https://communityengagement.ubc.ca/partnering-in-research/promotion-and-tenure-takeaways/)
+- The [San Francisco Declaration on Research Assessment](https://sfdora.org/read/) and its resulting initiative, [DORA](https://sfdora.org/about-dora/), as well as the [Leiden Manifesto](https://www.leidenmanifesto.org/) represent many of the criticisms of academia's reliance on quantitative metrics.
+ - Refer to the DORA [Guidance on the responsible use of quantitative indicators in research assessment](https://zenodo.org/doi/10.5281/zenodo.10979643) for an outline of the limitations of popular indicators.
+- You can read more about these metrics in the [Research Impact][LibGuide_ResearchImpact] guide.
 
-##### Grant funding
+**Research impact metrics are used in researcher evaluation for tenure and promotion reviews, grant applications, and award or scholarship nominations.** The Federation for the Humanities and Social Sciences has recommended diverse and flexible impact indicators that include qualitative methods.
 
-### Impact assessment for alternative research outputs
-[DORA](https://sfdora.org/about-dora/)
-[](https://www.evalresearchgroup.com/_files/ugd/f5c597_6e2fbb3c82c047728c41ea1d231b390f.pdf)
-[Values-based assessment](https://sfdora.org/resource/worksheet-for-values-based-academic-assessment/)
-[](https://sfdora.org/resource/humetricshss-workshop-kit/)
-[UNESCO (2022). BEYOND LIMITS New Ways to Reinvent Higher Education](https://cdn.eventscase.com/www.whec2022.org/uploads/users/699058/uploads/69c2df623079c3845e236c56ba2d7a8aa21b3d75489e28c7910226f24f7989aec7aae05a23f31fae4587aeb4be088f99dccd.6282b2a95281d.pdf)
-[](https://sfdora.org/resource/the-open-reviewers-toolkit/)
-[](https://sfdora.org/resource/room-for-everyones-talent/)
-[](https://www.commonapproach.org/standards/common-foundations/)
+This portion of the advocacy guide largely focuses on resources for qualitative measurements and expressions of impact, with emphasis on resources for advocacy relating to tenure and promotion review. Grant writing resources are in the section that follows.
 
-#### Narrative CVs
-[](https://sfdora.org/resource/writing-and-evaluating-narrative-cvs-breaking-barriers-in-research-funding-applications/)
-[](https://sfdora.org/resource/narrative-cv-implementation-and-feedback-results/)
-[](https://sfdora.org/resource/using-narrative-cvs-identifying-shared-objectives-and-monitoring-effectiveness/)
-[UCalgary guide on Narrative CV writing](https://tcvguide.ca/#quickstart), [](https://tcvguide.ca/)
-[Tri-agency CV](https://cihr-irsc.gc.ca/e/53574.html) and [Tri-agency CV review](https://cihr-irsc.gc.ca/e/54339.html)
-[](https://researchimpact.ca/resources/narrative-cv/)
+- [Approaches to Assessing Impacts in the Humanities and Social Sciences](https://www.federationhss.ca/en/approaches-assessing-impacts-humanities-and-social-sciences) report from the Federation for the Humanities and Social Sciences by Peter Severinson, or see its [associated webinar](https://www.federationhss.ca/en/assessing-impacts-hss).
+- [Research Impact Categories and Example of Relevant Indicators](https://prizes.research.ubc.ca/resources/research-impact) compiled by the UBC Office of Research Prizes & Awards
 
-#### Assessment frameworks for community-engaged projects
-[Impact narratives](https://sfdora.org/resource/researcher-impact-framework-building-audience-focused-evidence-based-impact-narratives/)
-[Carnegie Classification](https://carnegieclassifications.acenet.edu/elective-classifications/community-engagement/)
- [Carnegie Classification in Canada](https://carnegieclassifications.acenet.edu/news/canadian-carnegie-community-engagement/)
- [Carnegie Classification at UBC](https://communityengagement.ubc.ca/our-work/canadian-carnegie-community-engagement-classification/)
-[Collective Impact Forum Guide to Evaluating Collective Impact](https://collectiveimpactforum.org/resource/guide-to-evaluating-collective-impact/)
-[](https://researchimpact.ca/resources/research-impact-assessment-new-approaches-and-resources/)
+[LibGuide_ResearchImpact]: https://guides.library.ubc.ca/researchimpact
 
-### Assessment frameworks for research-creations
-[Article on evaluating arts-based research](https://helenkara.com/2017/08/31/how-to-evaluate-excellence-in-arts-based-research/)
-[](https://www.rassismusmonitor.de/en/methods/art-based-research-methods/)
-[](http://hdl.handle.net/10214/14584)
+## Narrative-based impact measurement
 
-#### For arts-based research
-#### For comics studies
-#### For Critical Play Lab members
-#### For film studies
-#### For pop pedagogies
-[Practice-based Research](https://practitionerresearchintheartmuseum.com/2023/07/27/assessing-quality-in-practice-based-research/)
+These are some resources for framing, writing, or presenting narratives that demonstrate research impact.
 
+- [Researcher Impact Framework: Building Audience-Focused Evidence-Based Impact Narratives](https://doi.org/10.25546/98474) by Giovanna De Moura Rocha Lima and Sarah Bowman
+- [Evaluation Guide of Guides](https://www.dropbox.com/scl/fi/4rlil9yo5km2138ido380/Evaluation-Accessible.pdf?rlkey=fuil1k2li1x4n6knorlha8csh&st=0t974qy7&dl=0) by Anneliese Poetz and David Phipps from the Kids Brain Health Network and York University, which includes details on various guides for planning program evaluation methodologies, with an emphasis on health-oriented programming
+- [The ‘Most Significant Change’ (MSC) Technique](https://mande.co.uk/special-issues/most-significant-change-msc/) by Rick Davies, a participatory monitoring and evaluation method for social change programs
+- [Common Foundations of the Common Approach to Impact Measurement](https://www.commonapproach.org/standards/common-foundations/) is a minimum standard for effective impact measurement that breaks down 5 priciples into essential practices with explanations and suggestions
+
+### Narrative CVs
+Narrative CVs are a "CV format that provides structured written descriptions of academics' or researchers' contributions and achievements that reflect a broad range of relevant skills and experiences."[^1]
+
+The Canadian federal granting agencies have introduced the [Tri-agency CV](https://cihr-irsc.gc.ca/e/53574.html), a form of narrative CV that allows grant applicants to connect the funding opportunity to their experiences in and out of academia. The tri-agencies have provided [guidance for writing narrative CVs](https://cihr-irsc.gc.ca/lms/e/app/TCV-LearningTool/) and for [reviewing the CVs](https://cihr-irsc.gc.ca/e/54339.html).
+
+- A comprehensive list of library collections, tools, and other resources can be found on the [Research Impact Canada page on narrative CVs](https://researchimpact.ca/resources/narrative-cv/).
+  - Of note on the list above is the [University of Calgary's Tri-Agency Narrative CV Guide](https://tcvguide.ca/).
+- [Writing and Evaluating Narrative CVs - Breaking Barriers in Research Funding Applications](https://doi.org/10.15126/901716 ) by Fabio Fasoli, Hannah L Frith, Susan Hutton, and Noelia Estella Donata Noel suggests that narrative CVs that express more ownership and agency are more favoured by reviewers and provides examples for rephrasing CV language
+
+[^1]: Fritch et al. Using Narrative CVs: Identifying shared objectives and monitoring effectiveness. (2024). FORGEN COP, Science Foundation Ireland, The Declaration on
+Research Assessment, UK Research and Innovation, Swiss National Science Foundation and the University of Bristol, Elizabeth Blackwell Institute for Health Research. [DOI: 10.5281/zenodo.10845837](https://doi.org/10.5281/zenodo.10845837)
