@@ -2,7 +2,7 @@
 title: Alternative Research Output Advocacy Guide
 author: Vanessa Chan
 date: 2026-12-10
-last-updated: 2026-12-09
+last-updated: 2026-12-11
 layout: post
 categories: [topic-guides, scholarly-communications]
 gindex: true
