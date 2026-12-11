@@ -63,6 +63,7 @@ The following is a showcase of policies and frameworks for evaluating alternativ
 
 - [Evaluation of Research, Scholarship, and Creative Activities](https://www.caut.ca/policy-statements/evaluation-of-research-scholarship-and-creative-activities/) policy statement from the Canadian Association of University Teachers
 - [Humanities Assessment Hub](https://sites.lsa.umich.edu/humanities-assessment-archive/) from the University of Michigan has examples and resources for assessing research in the humanities
+- Mustajoki H, Pölönen J, Gregory K, Ivanović D, Brasse V, Kesäniemi J, Koivisto E, Pylvänäinen E. (2021). Making FAIReR assessments possible. Final report of EOSC Co-Creation projects: “European overview of career merit systems” and “Vision for research data in research careers” [DOI: 10.5281/zenodo.4701375](https://doi.org/10.5281/zenodo.4701375)
 
 ### Assessment frameworks for community-engaged projects and public scholarship
 
