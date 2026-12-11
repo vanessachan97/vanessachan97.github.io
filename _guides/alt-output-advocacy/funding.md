@@ -47,7 +47,7 @@ _____
 - Centre for Community Engaged Learning - [Student Grants](https://ccel.ubc.ca/students/ccel-grants/)
 - **Community Engagement** [list of awards & funding](https://communityengagement.ubc.ca/resources/awards-funding/)
   - [Community-University Engagement Support (CUES) Fund](https://communityengagement.ubc.ca/our-work/cues-fund/)
-  - [Community Engagement Partnership Recognition and Exploration (PRE) Fund](https://communityengagement.ubc.ca/our-work/partnership-recognition-and-exploration-fund/)
+  - [Partnership Recognition and Exploration (PRE) Fund](https://communityengagement.ubc.ca/our-work/partnership-recognition-and-exploration-fund/)
 - [Walter Gage Memorial Fund](https://students.ubc.ca/campus-life/involved/funding-project/walter-gage-memorial-fund/)
 
 ### External grants and awards
