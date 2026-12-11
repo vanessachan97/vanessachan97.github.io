@@ -8,23 +8,7 @@ categories: topic-guides scholarly-communications
 layout: post
 ---
 
-## Writing grant applications
-
-### UBC resources
-
-- **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
-- **Need application support?** Reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators)
-- **Request a workshop** on [applying for grants](https://ccel.ubc.ca/workshops/applying-for-a-grant/) with the UBC Centre for Community Engaged Learning
-
-### External resources
-
-- [Purdue OWL guide on grant writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html)
-- [Supporting Research Impact in Grant Applications](https://researchimpact.ca/resources/supporting-research-impact-in-grant-applications/) - Research Impact Canada webinar with Dr. David Phipps from February 12, 2019
-
-> #### Part of the arts-based research stream?
-> Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
-
-_____
+> This portion of the advocacy guide primarily links to resources for finding funding through and outside of UBC. It also provides a handful of resources on grant writing.
 
 ## Seeking funding sources
 
@@ -61,3 +45,21 @@ _____
 - [Research Impact Canada Award](https://researchimpact.ca/kmb-research/ric-award/) for graduate students (Master's and Doctorate)
 - [Mitacs Accelerate](https://www.mitacs.ca/our-programs/accelerate/)
 - [Trudeau Foundation Doctoral Scholarship](https://www.trudeaufoundation.ca/become-a-scholar/)
+
+____
+
+## Writing grant applications
+
+### UBC resources
+
+- **Are you UBC faculty getting Tri-Agency (SSHRC, CIHR, NSERC, NFRF) funding?** Access resources from [Support Programs to Advance Research Capacity (SPARC)](https://sparc.ubc.ca/), including information on current competitions, templates, and samples of successful applications
+- **Need application support?** Reach out to your faculty or school's [grant facilitator](https://ors.ubc.ca/funding-opportunities/grant-facilitators)
+- **Request a workshop** on [applying for grants](https://ccel.ubc.ca/workshops/applying-for-a-grant/) with the UBC Centre for Community Engaged Learning
+
+### External resources
+
+- [Purdue OWL guide on grant writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html)
+- [Supporting Research Impact in Grant Applications](https://researchimpact.ca/resources/supporting-research-impact-in-grant-applications/) - Research Impact Canada webinar with Dr. David Phipps from February 12, 2019
+
+> #### Part of the arts-based research stream?
+> Take a look at the [SSHRC guidance on applications for research-creations](https://sshrc-crsh.canada.ca/en/funding/opportunities/resources/preparing-application-involving-research-creation.aspx).
