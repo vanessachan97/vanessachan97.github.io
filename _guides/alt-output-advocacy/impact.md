@@ -48,4 +48,6 @@ These are some resources for framing, writing, or presenting narratives that dem
   - Of note on the list above is the [University of Calgary's Tri-Agency Narrative CV Guide](https://tcvguide.ca/).
 - [Writing and Evaluating Narrative CVs - Breaking Barriers in Research Funding Applications](https://doi.org/10.15126/901716 ) by Fabio Fasoli, Hannah L Frith, Susan Hutton, and Noelia Estella Donata Noel suggests that narrative CVs that express more ownership and agency are more favoured by reviewers and provides examples for rephrasing CV language
 
+____
+
 [^2]: Fritch et al. Using Narrative CVs: Identifying shared objectives and monitoring effectiveness. (2024). FORGEN COP, Science Foundation Ireland, The Declaration on Research Assessment, UK Research and Innovation, Swiss National Science Foundation and the University of Bristol, Elizabeth Blackwell Institute for Health Research. [DOI: 10.5281/zenodo.10845837](https://doi.org/10.5281/zenodo.10845837)
