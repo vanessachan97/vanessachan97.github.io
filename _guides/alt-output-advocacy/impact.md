@@ -24,6 +24,8 @@ Traditionally, this has been measured with **quantitative metrics**, such as cit
 
 **Research impact metrics are used in researcher evaluation for tenure and promotion reviews, grant applications, and award or scholarship nominations.** The Federation for the Humanities and Social Sciences has recommended diverse and flexible impact indicators that include qualitative methods.[^1] See, for example, [Research Impact Categories and Example of Relevant Indicators](https://prizes.research.ubc.ca/resources/research-impact) compiled by the UBC Office of Research Prizes & Awards.
 
+**With the various media the Pop Culture Cluster creates, journal article metrics or altmetrics that rely in DOIs may not be appropriate for showcasing your scholarly contributions and community-centred projects.**
+
 [LibGuide_ResearchImpact]: https://guides.library.ubc.ca/researchimpact
 [^1]: [Approaches to Assessing Impacts in the Humanities and Social Sciences](https://www.federationhss.ca/en/approaches-assessing-impacts-humanities-and-social-sciences) report from the Federation for the Humanities and Social Sciences by Peter Severinson, or see its [associated webinar](https://www.federationhss.ca/en/assessing-impacts-hss).
 
