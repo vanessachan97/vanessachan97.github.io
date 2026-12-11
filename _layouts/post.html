@@ -35,8 +35,7 @@
                 <div class="body-inner">
                     {%- include body.html -%}
 
-                    {% assign guide_pages = site.guides | where: "gindex", nil %}
-                    {% if guide_pages %}
+                    {% if page.guide and gindex != "true" %}
                     Last updated by {{ page.author }} on {{ page.date | date: "%Y-%m-%d" }}.
                     {% endif %}
                     
