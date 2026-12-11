@@ -35,7 +35,10 @@
                 <div class="body-inner">
                     {%- include body.html -%}
 
-                    Last updated by {{ page.author }} on {{ page.date | date_to_long_string }}.
+                    {% assign guide_pages = site.guides | where: "gindex", nil %}
+                    {% if guide_pages %}
+                    Last updated by {{ page.author }} on {{ page.date | date: "%Y-%m-%d" }}.
+                    {% endif %}
                     
                     {% if page.previous %}
                         <a href="{{site.baseurl}}{{page.previous.url}}" class="navigation navigation-prev navigation-unique" aria-label="Previous page: {{page.previous.title}}">
