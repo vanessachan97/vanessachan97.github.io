@@ -7,7 +7,6 @@ layout: post
     {% for c in site.categories %}
       {% if c.categories contains page_category %}
       <li>
-        <strong>
           <a href="{{ c.url | relative_url }}">
             {{ c.title | escape }}
           </a>
