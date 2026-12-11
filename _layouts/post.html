@@ -35,6 +35,8 @@
                 <div class="body-inner">
                     {%- include body.html -%}
 
+                    Last updated by {{ page.author }} on {{ page.date | date_to_long_string }}.
+                    
                     {% if page.previous %}
                         <a href="{{site.baseurl}}{{page.previous.url}}" class="navigation navigation-prev navigation-unique" aria-label="Previous page: {{page.previous.title}}">
                             <i class="fa fa-angle-left"></i>
