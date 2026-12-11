@@ -17,7 +17,7 @@ This guide is a starting point for researchers with the [Pop Culture Cluster][Po
 [Pop Culture Cluster]: https://pop-culture.arts.ubc.ca/
 
 ### What are Alternative Research Outputs?
-For the purposes of this guide, *alternative research outputs* refer to...
+For the purposes of this guide, *alternative research outputs* refer to products and outcomes of research that do not fall within traditional scholarly publishing and communications such as journal articles, manuscripts, and conference papers.
 
 ## Related research guides
 - [Research Impact][LibGuide_ResearchImpact]
